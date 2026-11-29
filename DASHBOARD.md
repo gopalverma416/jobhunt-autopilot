@@ -1,15 +1,17 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-11-29 01:15 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-11-29 13:23 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (1952)
+## 🎯 To apply (1954)
 
 _Sorted best-match first when Gemini scoring is on._
 
 | fit | found | role | company | apply | after applying, run |
 |---|---|---|---|---|---|
+| — | 2026-11-29 | Software Engineer (AMS) | Avaloq | [apply ↗](https://www.adzuna.in/land/ad/5982444805?se=pgIXHfjr8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=616fbe19&v=F364F52487E1F3328D2894E2B77B0039C5C98512) | `python track.py applied 5982444805?se=pgIXHfjr8RGd` |
+| — | 2026-11-29 | Software Engineer | Microsoft Corporation | [apply ↗](https://www.adzuna.in/details/5982439072?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5982439072?utm_medium=api&` |
 | — | 2026-11-28 | Generative AI & Agent Systems Engineer | Bosch Group | [apply ↗](https://www.adzuna.in/details/5981065145?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5981065145?utm_medium=api&` |
 | — | 2026-11-28 | Software Engineer, DevOps | Conga | [apply ↗](https://www.adzuna.in/details/5981063243?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5981063243?utm_medium=api&` |
 | — | 2026-11-28 | Python Software Engineer, AVP | Natwest Group | [apply ↗](https://www.adzuna.in/details/5980919085?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5980919085?utm_medium=api&` |
