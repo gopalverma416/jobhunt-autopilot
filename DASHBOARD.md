@@ -1,15 +1,20 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-01 22:38 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-02 21:37 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (1965)
+## 🎯 To apply (1970)
 
 _Sorted best-match first when Gemini scoring is on._
 
 | fit | found | role | company | apply | after applying, run |
 |---|---|---|---|---|---|
+| — | 2026-12-02 | Custom Software Engineer | Accenture | [apply ↗](https://www.adzuna.in/details/5986482972?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5986482972?utm_medium=api&` |
+| — | 2026-12-02 | Control & Protection Application Software Engineer | GE Vernova | [apply ↗](https://www.adzuna.in/details/5986482628?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5986482628?utm_medium=api&` |
+| — | 2026-12-02 | Software Development Engineer - I (W- RN) | Groww. | [apply ↗](https://www.adzuna.in/details/5986482396?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5986482396?utm_medium=api&` |
+| — | 2026-12-02 | Software Engineer - AI | Barclays | [apply ↗](https://www.adzuna.in/details/5986482141?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5986482141?utm_medium=api&` |
+| — | 2026-12-02 | Software Engineer (Python) | Commvault | [apply ↗](https://www.adzuna.in/details/5986482016?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5986482016?utm_medium=api&` |
 | — | 2026-12-01 | Software Engineer | Aptiv | [apply ↗](https://www.adzuna.in/details/5983457815?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5983457815?utm_medium=api&` |
 | — | 2026-12-01 | Software Engineer, Node | Matter Labs | [apply ↗](https://www.adzuna.in/details/5983344556?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5983344556?utm_medium=api&` |
 | — | 2026-12-01 | Software Engineer, Developer and Agent Tools | Cloudflare | [apply ↗](https://boards.greenhouse.io/cloudflare/jobs/8417746?gh_jid=8417746) | `python track.py applied 8417746?gh_jid=8417746` |
