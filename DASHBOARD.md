@@ -1,15 +1,18 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-02 21:37 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-04 01:05 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (1970)
+## 🎯 To apply (1973)
 
 _Sorted best-match first when Gemini scoring is on._
 
 | fit | found | role | company | apply | after applying, run |
 |---|---|---|---|---|---|
+| — | 2026-12-04 | VP, Software Development Engineer in Test (SDET) | Barclays | [apply ↗](https://www.adzuna.in/details/5988301532?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5988301532?utm_medium=api&` |
+| — | 2026-12-04 | Software Engineer | Cisco | [apply ↗](https://www.adzuna.in/details/5988299927?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5988299927?utm_medium=api&` |
+| — | 2026-12-04 | Software Engineer (Associate) | Glory | [apply ↗](https://www.adzuna.in/details/5988298840?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5988298840?utm_medium=api&` |
 | — | 2026-12-02 | Custom Software Engineer | Accenture | [apply ↗](https://www.adzuna.in/details/5986482972?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5986482972?utm_medium=api&` |
 | — | 2026-12-02 | Control & Protection Application Software Engineer | GE Vernova | [apply ↗](https://www.adzuna.in/details/5986482628?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5986482628?utm_medium=api&` |
 | — | 2026-12-02 | Software Development Engineer - I (W- RN) | Groww. | [apply ↗](https://www.adzuna.in/details/5986482396?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5986482396?utm_medium=api&` |
