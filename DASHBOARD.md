@@ -1,10 +1,10 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-04 01:05 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-04 13:53 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (1973)
+## 🎯 To apply (1977)
 
 _Sorted best-match first when Gemini scoring is on._
 
@@ -13,6 +13,10 @@ _Sorted best-match first when Gemini scoring is on._
 | — | 2026-12-04 | VP, Software Development Engineer in Test (SDET) | Barclays | [apply ↗](https://www.adzuna.in/details/5988301532?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5988301532?utm_medium=api&` |
 | — | 2026-12-04 | Software Engineer | Cisco | [apply ↗](https://www.adzuna.in/details/5988299927?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5988299927?utm_medium=api&` |
 | — | 2026-12-04 | Software Engineer (Associate) | Glory | [apply ↗](https://www.adzuna.in/details/5988298840?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5988298840?utm_medium=api&` |
+| — | 2026-12-04 | Software Engineer | Coinbase | [apply ↗](https://www.adzuna.in/details/5989582983?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5989582983?utm_medium=api&` |
+| — | 2026-12-04 | Software Engineer | Flexera | [apply ↗](https://www.adzuna.in/details/5989556841?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5989556841?utm_medium=api&` |
+| — | 2026-12-04 | Software Engineer - Enterprise Apps | Rubrik | [apply ↗](https://www.rubrik.com/company/careers/departments/job.8405589?gh_jid=8405589) | `python track.py applied job.8405589?gh_jid=8405589` |
+| — | 2026-12-04 | Software Development Engineer (L2) | Twilio | [apply ↗](https://job-boards.greenhouse.io/twilio/jobs/8443786) | `python track.py applied 8443786` |
 | — | 2026-12-02 | Custom Software Engineer | Accenture | [apply ↗](https://www.adzuna.in/details/5986482972?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5986482972?utm_medium=api&` |
 | — | 2026-12-02 | Control & Protection Application Software Engineer | GE Vernova | [apply ↗](https://www.adzuna.in/details/5986482628?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5986482628?utm_medium=api&` |
 | — | 2026-12-02 | Software Development Engineer - I (W- RN) | Groww. | [apply ↗](https://www.adzuna.in/details/5986482396?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5986482396?utm_medium=api&` |

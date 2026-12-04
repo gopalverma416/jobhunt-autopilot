@@ -1020,6 +1020,18 @@
 "first": "2026-12-01T22:38:04+00:00",
 "sig": "twilio|software engineer platform access"
 },
+"https://job-boards.greenhouse.io/twilio/jobs/8443786": {
+"first": "2026-12-04T13:53:25+00:00",
+"sig": "twilio|software development engineer"
+},
+"https://job-boards.greenhouse.io/twilio/jobs/8443790": {
+"first": "2026-12-04T13:53:25+00:00",
+"sig": "twilio|software development engineer"
+},
+"https://job-boards.greenhouse.io/twilio/jobs/8443792": {
+"first": "2026-12-04T13:53:25+00:00",
+"sig": "twilio|software development engineer"
+},
 "https://job-boards.greenhouse.io/vercel/jobs/5179639004": {
 "first": "2026-07-14T13:22:24+00:00",
 "sig": "vercel|software engineer cdn"
@@ -15528,6 +15540,26 @@
 "first": "2026-12-04T01:05:00+00:00",
 "sig": "accenture|custom software engineer"
 },
+"https://www.adzuna.in/details/5989463048?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-04T13:53:25+00:00",
+"sig": "cloudbees|software engineer java"
+},
+"https://www.adzuna.in/details/5989549494?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-04T13:53:25+00:00",
+"sig": "quest global|software engineer c"
+},
+"https://www.adzuna.in/details/5989556841?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-04T13:53:25+00:00",
+"sig": "flexera|software engineer"
+},
+"https://www.adzuna.in/details/5989582554?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-04T13:53:25+00:00",
+"sig": "moonshot|full stack engineer mobile"
+},
+"https://www.adzuna.in/details/5989582983?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-04T13:53:25+00:00",
+"sig": "coinbase|software engineer"
+},
 "https://www.adzuna.in/land/ad/5819192387?se=8uEEIv-K8RGbLL45Ug83Nw&utm_medium=api&utm_source=616fbe19&v=3256D90662C75EA8C93EAA709015A5A64BF6A183": {
 "first": "2026-07-29T03:39:48+00:00",
 "sig": "abb|configurator solution specialist full stack"
@@ -17064,6 +17096,10 @@
 "first": "2026-11-13T01:05:00+00:00",
 "sig": "rubrik|software engineer ui test"
 },
+"https://www.rubrik.com/company/careers/departments/job.8405589?gh_jid=8405589": {
+"first": "2026-12-04T13:53:25+00:00",
+"sig": "rubrik|software engineer enterprise apps"
+},
 "https://www.samsara.com/company/careers/roles/8076414?gh_jid=8076414": {
 "first": "2026-07-29T06:45:13+00:00",
 "sig": "samsara|safety event review specialist new grad"
@@ -17939,6 +17975,7 @@
 "fis capital markets|junior software engineer": "2026-10-17T18:30:28+00:00",
 "fiserv|sde": "2026-11-05T12:20:46+00:00",
 "fiserv|software development engineer": "2026-10-07T21:18:17+00:00",
+"flexera|software engineer": "2026-12-04T13:53:25+00:00",
 "flux auto|embedded software engineer": "2026-10-07T15:33:20+00:00",
 "fnz|full stack engineer": "2026-09-12T18:23:34+00:00",
 "ford motor company|cad software engineer": "2026-10-12T05:58:21+00:00",
@@ -18385,6 +18422,7 @@
 "moody's|associate software engineer": "2026-11-13T12:12:22+00:00",
 "moody's|software engineer": "2026-07-14T13:22:20+00:00",
 "moody's|software engineer sharepoint developer": "2026-09-01T19:23:46+00:00",
+"moonshot|full stack engineer mobile": "2026-12-04T13:53:25+00:00",
 "morgan stanley|java software engineer vice president parametric": "2026-10-24T12:40:49+00:00",
 "morningstar|software engineer onboarding": "2026-08-18T13:07:34+00:00",
 "motorola solutions|full stack angular nodejs developer": "2026-08-10T17:08:40+00:00",
@@ -18639,6 +18677,7 @@
 "quanteon solutions|software engineer": "2026-11-17T13:26:33+00:00",
 "quanteon solutions|software engineer react native ai": "2026-11-17T13:26:33+00:00",
 "quess it staffing|net full stack": "2026-08-08T02:22:46+00:00",
+"quest global|software engineer c": "2026-12-04T13:53:25+00:00",
 "quest global|software engineer product management platforms": "2026-10-01T15:27:27+00:00",
 "quik hire staffing|software engineer ruby remote": "2026-09-13T13:18:35+00:00",
 "quorum software|software engineer i dawinci hybrid work model": "2026-07-18T03:32:23+00:00",
@@ -18703,6 +18742,7 @@
 "rubrik|software engineer atlas": "2026-07-23T10:34:57+00:00",
 "rubrik|software engineer cloud azure": "2026-10-07T05:59:43+00:00",
 "rubrik|software engineer cloud native protection": "2026-08-20T08:56:32+00:00",
+"rubrik|software engineer enterprise apps": "2026-12-04T13:53:25+00:00",
 "rubrik|software engineer hypervisor": "2026-07-14T06:28:46+00:00",
 "rubrik|software engineer iam": "2026-08-31T16:09:54+00:00",
 "rubrik|software engineer product infra core services": "2026-10-21T13:48:23+00:00",
