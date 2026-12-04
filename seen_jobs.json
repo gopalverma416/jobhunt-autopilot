@@ -1000,6 +1000,10 @@
 "first": "2026-10-13T19:17:27+00:00",
 "sig": "twilio|software engineer messaging channels team"
 },
+"https://job-boards.greenhouse.io/twilio/jobs/8266975": {
+"first": "2026-12-04T23:14:57+00:00",
+"sig": "twilio|software engineer"
+},
 "https://job-boards.greenhouse.io/twilio/jobs/8319386": {
 "first": "2026-11-02T18:21:51+00:00",
 "sig": "twilio|software engineer"
@@ -1319,6 +1323,10 @@
 "https://jobs.ashbyhq.com/supabase/30cc053e-33dc-4924-a870-2cf41c296b01": {
 "first": "2026-11-23T20:13:43+00:00",
 "sig": "supabase|software engineer interfaces backend"
+},
+"https://jobs.ashbyhq.com/supabase/58bdebab-b544-41df-8c25-de6c7ba60723": {
+"first": "2026-12-04T23:14:57+00:00",
+"sig": "supabase|software engineer observability logging japan singapore"
 },
 "https://jobs.ashbyhq.com/supabase/7c5eb3fc-1087-4c1c-b3a2-a19fe01dd259": {
 "first": "2026-10-21T23:19:20+00:00",
@@ -15560,6 +15568,50 @@
 "first": "2026-12-04T13:53:25+00:00",
 "sig": "coinbase|software engineer"
 },
+"https://www.adzuna.in/details/5989812648?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-04T23:14:57+00:00",
+"sig": "tyson it solutions india|quality engineer i int"
+},
+"https://www.adzuna.in/details/5989812732?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-04T23:14:57+00:00",
+"sig": "cisco|software engineer python rag llm ai gen ai snowflake"
+},
+"https://www.adzuna.in/details/5989814188?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-04T23:14:57+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/5989814339?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-04T23:14:57+00:00",
+"sig": "amazon|software development engineer fintech fintech fincompass"
+},
+"https://www.adzuna.in/details/5989814516?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-04T23:14:57+00:00",
+"sig": "philips|software engineer test"
+},
+"https://www.adzuna.in/details/5989815208?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-04T23:14:57+00:00",
+"sig": "h2o.ai|software engineer"
+},
+"https://www.adzuna.in/details/5989815381?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-04T23:14:57+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/5989815410?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-04T23:14:55+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/5989815515?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-04T23:14:52+00:00",
+"sig": "barclays|customer journey labs software engineer"
+},
+"https://www.adzuna.in/details/5989815562?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-04T23:14:52+00:00",
+"sig": "cisco|software engineer c c python scripting networking years"
+},
+"https://www.adzuna.in/details/5989957274?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-04T23:14:52+00:00",
+"sig": "cloudbees|software engineer"
+},
 "https://www.adzuna.in/land/ad/5819192387?se=8uEEIv-K8RGbLL45Ug83Nw&utm_medium=api&utm_source=616fbe19&v=3256D90662C75EA8C93EAA709015A5A64BF6A183": {
 "first": "2026-07-29T03:39:48+00:00",
 "sig": "abb|configurator solution specialist full stack"
@@ -16900,6 +16952,10 @@
 "first": "2026-11-27T13:51:36+00:00",
 "sig": "amazon|software development engineer finance technology"
 },
+"https://www.amazon.jobs/en/jobs/10621187/software-development-engineer-ads-ai-core-infra-ads-datalake-advertising-core-infra": {
+"first": "2026-12-04T23:14:57+00:00",
+"sig": "amazon|software development engineer ads ai core infra ads datalake advertising core infra"
+},
 "https://www.axonius.com/company/careers/open-jobs?gh_jid=7818971003": {
 "first": "2026-07-30T10:34:34+00:00",
 "sig": "axonius|backend engineer s o paulo"
@@ -17302,6 +17358,7 @@
 "amazon|software developer kernel engineer ssg": "2026-11-27T00:34:39+00:00",
 "amazon|software developer platform bsp engineer ssg": "2026-07-30T17:48:44+00:00",
 "amazon|software development engineer": "2026-07-14T12:15:30+00:00",
+"amazon|software development engineer ads ai core infra ads datalake advertising core infra": "2026-12-04T23:14:57+00:00",
 "amazon|software development engineer ads campaign management": "2026-08-04T14:39:46+00:00",
 "amazon|software development engineer affs": "2026-07-29T06:45:13+00:00",
 "amazon|software development engineer aft external fulfillment": "2026-08-21T08:58:17+00:00",
@@ -17358,6 +17415,7 @@
 "amazon|software development engineer fba": "2026-07-29T10:48:49+00:00",
 "amazon|software development engineer fba defect prevention": "2026-10-10T05:52:51+00:00",
 "amazon|software development engineer finance technology": "2026-11-27T13:51:36+00:00",
+"amazon|software development engineer fintech fintech fincompass": "2026-12-04T23:14:57+00:00",
 "amazon|software development engineer fire tablet": "2026-10-14T20:12:06+00:00",
 "amazon|software development engineer fixed term contract international fba tech": "2026-09-09T19:16:50+00:00",
 "amazon|software development engineer fulfillment by amazon fba": "2026-07-21T06:41:37+00:00",
@@ -17527,6 +17585,7 @@
 "bank of america|software engineer apprentice": "2026-11-29T22:40:25+00:00",
 "bank of america|software engineer i a gbs ind": "2026-11-01T20:30:12+00:00",
 "barclays|api software engineer avp": "2026-10-24T18:47:36+00:00",
+"barclays|customer journey labs software engineer": "2026-12-04T23:14:52+00:00",
 "barclays|customer journey labs software engineer avp": "2026-10-18T18:38:25+00:00",
 "barclays|java full stack developer": "2026-08-25T16:55:36+00:00",
 "barclays|java full stack engineer": "2026-08-04T18:03:43+00:00",
@@ -17709,6 +17768,7 @@
 "cisco|software engineer java go distributed systems microservices kafka cloud years": "2026-08-10T05:44:11+00:00",
 "cisco|software engineer java scala golang microservices kafka big data to years": "2026-07-31T07:14:09+00:00",
 "cisco|software engineer python ai cluster test automation years": "2026-11-06T21:29:27+00:00",
+"cisco|software engineer python rag llm ai gen ai snowflake": "2026-12-04T23:14:57+00:00",
 "cisco|software engineer python react ai exp yrs bangalore": "2026-08-12T05:46:26+00:00",
 "cisco|software engineer sdk developer c networking qos to years": "2026-12-04T01:05:00+00:00",
 "cisco|software engineer yrs reactjs angular java": "2026-08-02T06:46:30+00:00",
@@ -17728,6 +17788,7 @@
 "clickhouse|core software engineer c remote": "2026-07-12T12:26:43+00:00",
 "clickhouse|full stack software engineer billing team": "2026-07-12T12:26:43+00:00",
 "clickhouse|full stack software engineer control plane": "2026-07-12T12:26:43+00:00",
+"cloudbees|software engineer": "2026-12-04T23:14:52+00:00",
 "cloudbees|software engineer java": "2026-08-01T17:14:47+00:00",
 "cloudesign technology solutions|full stack engineer java reactjs ecommerce": "2026-09-16T13:30:17+00:00",
 "cloudesign technology solutions|full stack java developer": "2026-09-16T13:30:17+00:00",
@@ -18100,6 +18161,7 @@
 "h&m|software engineer": "2026-09-27T05:18:43+00:00",
 "h&m|software engineer backend java azure": "2026-08-13T21:03:33+00:00",
 "h&m|software engineer sap commerce cloud hybris": "2026-07-30T14:32:04+00:00",
+"h2o.ai|software engineer": "2026-12-04T23:14:57+00:00",
 "hackajob|software engineer": "2026-07-27T17:55:37+00:00",
 "hackerrank|software development engineer in test i": "2026-07-14T13:22:22+00:00",
 "hakk\u014dda, an ibm company|applied ai specialist cloud fullstack": "2026-09-07T19:58:18+00:00",
@@ -18599,6 +18661,7 @@
 "perforce|software engineer ruby": "2026-11-14T18:01:09+00:00",
 "perkinelmer|software development engineer": "2026-07-31T17:52:20+00:00",
 "pharmizza technology|application engineer full stack ai integration developer": "2026-11-15T06:31:29+00:00",
+"philips|software engineer test": "2026-12-04T23:14:57+00:00",
 "philips|software technologist c net full stack": "2026-08-29T19:24:48+00:00",
 "phinia|shopfloor apps software engineer cloud integration": "2026-08-23T16:43:16+00:00",
 "phonepe|software engineer android": "2026-07-12T06:29:34+00:00",
@@ -18912,6 +18975,7 @@
 "supabase|software engineer branching": "2026-09-02T12:46:30+00:00",
 "supabase|software engineer iac platform experience": "2026-07-14T13:22:23+00:00",
 "supabase|software engineer interfaces backend": "2026-11-23T20:13:43+00:00",
+"supabase|software engineer observability logging japan singapore": "2026-12-04T23:14:57+00:00",
 "supabase|software engineer pipelines": "2026-12-01T22:38:04+00:00",
 "supabase|software engineer postgres tooling": "2026-11-19T23:03:25+00:00",
 "supabase|software engineer storage": "2026-10-24T18:47:36+00:00",
@@ -19088,6 +19152,7 @@
 "twilio|software engineer supernetwork": "2026-11-21T01:31:11+00:00",
 "twilio|technical support engineer": "2026-07-14T13:22:24+00:00",
 "two circles|software engineer custom tech": "2026-08-22T13:00:54+00:00",
+"tyson it solutions india|quality engineer i int": "2026-12-04T23:14:57+00:00",
 "u.s. bank|software engineer": "2026-07-21T03:45:19+00:00",
 "u.s. bank|software engineer in": "2026-07-26T06:48:58+00:00",
 "u.s. bank|software engineer java": "2026-08-15T08:45:06+00:00",
