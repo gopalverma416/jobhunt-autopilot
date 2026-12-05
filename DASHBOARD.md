@@ -1,15 +1,17 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-05 07:45 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-05 17:13 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (1984)
+## 🎯 To apply (1986)
 
 _Sorted best-match first when Gemini scoring is on._
 
 | fit | found | role | company | apply | after applying, run |
 |---|---|---|---|---|---|
+| — | 2026-12-05 | Software Engineer - Pipelines | Jobgether | [apply ↗](https://www.adzuna.in/details/5991345999?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5991345999?utm_medium=api&` |
+| — | 2026-12-05 | Software Engineer - Enterprise Apps | Rubrik | [apply ↗](https://www.adzuna.in/details/5991344292?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5991344292?utm_medium=api&` |
 | — | 2026-12-04 | VP, Software Development Engineer in Test (SDET) | Barclays | [apply ↗](https://www.adzuna.in/details/5988301532?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5988301532?utm_medium=api&` |
 | — | 2026-12-04 | Software Engineer | Cisco | [apply ↗](https://www.adzuna.in/details/5988299927?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5988299927?utm_medium=api&` |
 | — | 2026-12-04 | Software Engineer (Associate) | Glory | [apply ↗](https://www.adzuna.in/details/5988298840?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5988298840?utm_medium=api&` |
