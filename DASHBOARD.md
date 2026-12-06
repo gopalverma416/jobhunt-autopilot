@@ -1,15 +1,16 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-05 17:13 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-06 01:41 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (1986)
+## 🎯 To apply (1987)
 
 _Sorted best-match first when Gemini scoring is on._
 
 | fit | found | role | company | apply | after applying, run |
 |---|---|---|---|---|---|
+| — | 2026-12-06 | Engineer, Application Development (Java Full stack) | Colt Technology Services | [apply ↗](https://www.adzuna.in/land/ad/5991628845?se=ylT7Ehbx8RG-s8q3f6_rgg&utm_medium=api&utm_source=616fbe19&v=730798940DBDA28BF62D33192E441214D34027FC) | `python track.py applied 5991628845?se=ylT7Ehbx8RG-` |
 | — | 2026-12-05 | Software Engineer - Pipelines | Jobgether | [apply ↗](https://www.adzuna.in/details/5991345999?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5991345999?utm_medium=api&` |
 | — | 2026-12-05 | Software Engineer - Enterprise Apps | Rubrik | [apply ↗](https://www.adzuna.in/details/5991344292?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5991344292?utm_medium=api&` |
 | — | 2026-12-04 | VP, Software Development Engineer in Test (SDET) | Barclays | [apply ↗](https://www.adzuna.in/details/5988301532?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5988301532?utm_medium=api&` |
