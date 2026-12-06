@@ -1,10 +1,10 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-06 13:29 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-06 22:46 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (1990)
+## 🎯 To apply (1993)
 
 _Sorted best-match first when Gemini scoring is on._
 
@@ -14,6 +14,9 @@ _Sorted best-match first when Gemini scoring is on._
 | — | 2026-12-06 | Software Development Engineer (Laravel, React & Game Development) | Mellow Vault | [apply ↗](https://www.adzuna.in/details/5992378161?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5992378161?utm_medium=api&` |
 | — | 2026-12-06 | Software engineer | Teradata | [apply ↗](https://www.adzuna.in/details/5992088774?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5992088774?utm_medium=api&` |
 | — | 2026-12-06 | Software Engineer - Enterprise Apps | Rubrik | [apply ↗](https://www.adzuna.in/details/5992088012?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5992088012?utm_medium=api&` |
+| — | 2026-12-06 | Specialist , FullStack Engineering | MSD | [apply ↗](https://www.adzuna.in/land/ad/5992650370?se=_vhr5sbx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=616fbe19&v=5809CE6D0BE8061486FCD11AFCBA928E710F5A30) | `python track.py applied 5992650370?se=_vhr5sbx8RGh` |
+| — | 2026-12-06 | Software Engineer - Java | Barclays | [apply ↗](https://www.adzuna.in/details/5992571268?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5992571268?utm_medium=api&` |
+| — | 2026-12-06 | .NET Full Stack Developer | Plan A Technologies | [apply ↗](https://www.adzuna.in/details/5992569885?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5992569885?utm_medium=api&` |
 | — | 2026-12-05 | Software Engineer - Pipelines | Jobgether | [apply ↗](https://www.adzuna.in/details/5991345999?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5991345999?utm_medium=api&` |
 | — | 2026-12-05 | Software Engineer - Enterprise Apps | Rubrik | [apply ↗](https://www.adzuna.in/details/5991344292?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5991344292?utm_medium=api&` |
 | — | 2026-12-04 | VP, Software Development Engineer in Test (SDET) | Barclays | [apply ↗](https://www.adzuna.in/details/5988301532?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5988301532?utm_medium=api&` |
