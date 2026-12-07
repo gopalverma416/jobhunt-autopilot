@@ -1,10 +1,10 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-07 08:11 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-07 21:53 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (1996)
+## 🎯 To apply (2000)
 
 _Sorted best-match first when Gemini scoring is on._
 
@@ -13,6 +13,10 @@ _Sorted best-match first when Gemini scoring is on._
 | — | 2026-12-07 | Software Engineer | Smiths Detection | [apply ↗](https://www.adzuna.in/details/5993048211?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5993048211?utm_medium=api&` |
 | — | 2026-12-07 | Software Developer - TXSeries | IBM | [apply ↗](https://www.adzuna.in/details/5993036075?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5993036075?utm_medium=api&` |
 | — | 2026-12-07 | Specialist , FullStack Engineering | MSD | [apply ↗](https://www.adzuna.in/land/ad/5992650370?se=OG_7uxXy8RGLhtiK_5faMA&utm_medium=api&utm_source=616fbe19&v=5809CE6D0BE8061486FCD11AFCBA928E710F5A30) | `python track.py applied 5992650370?se=OG_7uxXy8RGL` |
+| — | 2026-12-07 | Software Engineer | Smiths Detection | [apply ↗](https://www.adzuna.in/details/5993626793?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5993626793?utm_medium=api&` |
+| — | 2026-12-07 | Custom Software Engineer - API Testing | Trigent Software Private Limited | [apply ↗](https://www.adzuna.in/details/5993596815?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5993596815?utm_medium=api&` |
+| — | 2026-12-07 | Software Engineer | Bajaj Finance | [apply ↗](https://www.adzuna.in/details/5993521905?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5993521905?utm_medium=api&` |
+| — | 2026-12-07 | Intermediate Application Developer - Java, Full Stack | UPS | [apply ↗](https://www.adzuna.in/details/5993512742?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5993512742?utm_medium=api&` |
 | — | 2026-12-06 | Engineer, Application Development (Java Full stack) | Colt Technology Services | [apply ↗](https://www.adzuna.in/land/ad/5991628845?se=ylT7Ehbx8RG-s8q3f6_rgg&utm_medium=api&utm_source=616fbe19&v=730798940DBDA28BF62D33192E441214D34027FC) | `python track.py applied 5991628845?se=ylT7Ehbx8RG-` |
 | — | 2026-12-06 | Software Development Engineer (Laravel, React & Game Development) | Mellow Vault | [apply ↗](https://www.adzuna.in/details/5992378161?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5992378161?utm_medium=api&` |
 | — | 2026-12-06 | Software engineer | Teradata | [apply ↗](https://www.adzuna.in/details/5992088774?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5992088774?utm_medium=api&` |
