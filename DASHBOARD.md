@@ -1,16 +1,19 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-08 10:55 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-08 23:33 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (2001)
+## 🎯 To apply (2004)
 
 _Sorted best-match first when Gemini scoring is on._
 
 | fit | found | role | company | apply | after applying, run |
 |---|---|---|---|---|---|
 | — | 2026-12-08 | System Debug Software Engineer | Intel | [apply ↗](https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/System-Debug-Software-Engineer_JR0289184) | `python track.py applied System-Debug-Software-Engi` |
+| — | 2026-12-08 | Software Development Engineer Frontend | Weekday AI | [apply ↗](https://www.adzuna.in/details/5994894403?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5994894403?utm_medium=api&` |
+| — | 2026-12-08 | Software Engineer - Android | Barclays | [apply ↗](https://www.adzuna.in/details/5994805123?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5994805123?utm_medium=api&` |
+| — | 2026-12-08 | Software Dev Engineer I, Amazon University Talent Acquisition | Amazon | [apply ↗](https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition) | `python track.py applied software-dev-engineer-i-am` |
 | — | 2026-12-07 | Software Engineer | Smiths Detection | [apply ↗](https://www.adzuna.in/details/5993048211?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5993048211?utm_medium=api&` |
 | — | 2026-12-07 | Software Developer - TXSeries | IBM | [apply ↗](https://www.adzuna.in/details/5993036075?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5993036075?utm_medium=api&` |
 | — | 2026-12-07 | Specialist , FullStack Engineering | MSD | [apply ↗](https://www.adzuna.in/land/ad/5992650370?se=OG_7uxXy8RGLhtiK_5faMA&utm_medium=api&utm_source=616fbe19&v=5809CE6D0BE8061486FCD11AFCBA928E710F5A30) | `python track.py applied 5992650370?se=OG_7uxXy8RGL` |
