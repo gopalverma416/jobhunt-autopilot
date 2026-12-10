@@ -1,15 +1,18 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-09 11:22 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-10 03:00 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (2005)
+## 🎯 To apply (2008)
 
 _Sorted best-match first when Gemini scoring is on._
 
 | fit | found | role | company | apply | after applying, run |
 |---|---|---|---|---|---|
+| — | 2026-12-10 | Software Engineer | Microsoft | [apply ↗](https://www.adzuna.in/details/5996271363?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5996271363?utm_medium=api&` |
+| — | 2026-12-10 | AI & Agentic Software Engineer | Eli Lilly and Company | [apply ↗](https://www.adzuna.in/details/5996269871?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5996269871?utm_medium=api&` |
+| — | 2026-12-10 | Intermediate Backend Engineer | Gitlab | [apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8973111002) | `python track.py applied 8973111002` |
 | — | 2026-12-09 | Software Developer- PLSQL | Avaloq | [apply ↗](https://www.adzuna.in/land/ad/5995692576?se=iotwu8Lz8RGlookvDXxnyQ&utm_medium=api&utm_source=616fbe19&v=C6551110E0147364B92D5ED6EF0199746D7E8022) | `python track.py applied 5995692576?se=iotwu8Lz8RGl` |
 | — | 2026-12-08 | System Debug Software Engineer | Intel | [apply ↗](https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/System-Debug-Software-Engineer_JR0289184) | `python track.py applied System-Debug-Software-Engi` |
 | — | 2026-12-08 | Software Development Engineer Frontend | Weekday AI | [apply ↗](https://www.adzuna.in/details/5994894403?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5994894403?utm_medium=api&` |

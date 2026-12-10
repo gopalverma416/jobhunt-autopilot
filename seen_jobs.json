@@ -672,6 +672,10 @@
 "first": "2026-10-28T05:42:22+00:00",
 "sig": "gitlab|software engineer delivery release"
 },
+"https://job-boards.greenhouse.io/gitlab/jobs/8973111002": {
+"first": "2026-12-10T03:00:55+00:00",
+"sig": "gitlab|intermediate backend engineer"
+},
 "https://job-boards.greenhouse.io/gleanwork/jobs/4006731005": {
 "first": "2026-07-12T12:26:43+00:00",
 "sig": "glean|software engineer backend"
@@ -15912,6 +15916,58 @@
 "first": "2026-12-09T11:22:08+00:00",
 "sig": "zimmer biomet|ai software engineer"
 },
+"https://www.adzuna.in/details/5996269740?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-10T03:00:55+00:00",
+"sig": "houlihan lokey|ai systems and full stack platform engineer"
+},
+"https://www.adzuna.in/details/5996269871?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-10T03:00:55+00:00",
+"sig": "eli lilly and company|ai agentic software engineer"
+},
+"https://www.adzuna.in/details/5996270070?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-10T03:00:55+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/5996270399?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-10T03:00:55+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/5996270530?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-10T03:00:55+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/5996271056?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-10T03:00:55+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/5996271363?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-10T03:00:55+00:00",
+"sig": "microsoft|software engineer"
+},
+"https://www.adzuna.in/details/5996271400?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-10T03:00:55+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/5996271517?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-10T03:00:55+00:00",
+"sig": "thomson reuters|software engineer i"
+},
+"https://www.adzuna.in/details/5996271680?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-10T03:00:55+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/5996271760?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-10T03:00:55+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/5996272039?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-10T03:00:55+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/5996458918?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-10T03:00:55+00:00",
+"sig": "evolute group|field application engineer"
+},
 "https://www.adzuna.in/land/ad/5819192387?se=8uEEIv-K8RGbLL45Ug83Nw&utm_medium=api&utm_source=616fbe19&v=3256D90662C75EA8C93EAA709015A5A64BF6A183": {
 "first": "2026-07-29T03:39:48+00:00",
 "sig": "abb|configurator solution specialist full stack"
@@ -18317,6 +18373,7 @@
 "elevenlabs|full stack engineer frontend leaning creativemusic": "2026-10-13T11:48:21+00:00",
 "elevenlabs|full stack engineer frontend leaning studio": "2026-10-14T20:12:06+00:00",
 "elevenlabs|full stack engineer productions": "2026-10-13T19:17:27+00:00",
+"eli lilly and company|ai agentic software engineer": "2026-12-10T03:00:55+00:00",
 "elite worldgroup inc.|full stack developer": "2026-07-23T17:45:40+00:00",
 "ellucian|software engineer i react node aws": "2026-08-27T22:16:06+00:00",
 "elsevier|salesforce software engineer": "2026-10-02T05:37:31+00:00",
@@ -18362,6 +18419,7 @@
 "evnek technologies pvt ltd|generative ai engineer fullstack": "2026-08-26T16:59:02+00:00",
 "evnek technologies pvt ltd|software engineer ai platform backend": "2026-08-03T18:05:11+00:00",
 "evnek|software engineer ai platform backend": "2026-08-03T18:05:11+00:00",
+"evolute group|field application engineer": "2026-12-10T03:00:55+00:00",
 "exioms technology|mean stack software engineer": "2026-07-19T03:55:04+00:00",
 "experian|software engineer java full stack aws": "2026-07-15T14:09:35+00:00",
 "exxonmobil|bangalore career fair nov full stack developer": "2026-10-31T05:40:50+00:00",
@@ -18560,6 +18618,7 @@
 "houghton mifflin harcourt|software engineer": "2026-08-30T05:24:41+00:00",
 "houghton mifflin harcourt|software engineer java alfresco": "2026-08-30T05:24:41+00:00",
 "houghton mifflin harcourt|software engineer node js java full stack": "2026-08-30T05:24:39+00:00",
+"houlihan lokey|ai systems and full stack platform engineer": "2026-12-10T03:00:55+00:00",
 "hp|software application engineer": "2026-07-18T17:14:36+00:00",
 "hp|software developer java": "2026-12-04T01:05:00+00:00",
 "hsbc|iseries production support software engineer": "2026-08-23T08:48:26+00:00",
