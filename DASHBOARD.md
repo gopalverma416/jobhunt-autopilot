@@ -1,15 +1,18 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-10 19:42 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-11 10:14 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (2011)
+## 🎯 To apply (2014)
 
 _Sorted best-match first when Gemini scoring is on._
 
 | fit | found | role | company | apply | after applying, run |
 |---|---|---|---|---|---|
+| — | 2026-12-11 | Software Developer Engineer | Oracle | [apply ↗](https://www.adzuna.in/details/5999173098?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5999173098?utm_medium=api&` |
+| — | 2026-12-11 | Software Engineer | NetApp | [apply ↗](https://www.adzuna.in/details/5999172851?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5999172851?utm_medium=api&` |
+| — | 2026-12-11 | Fullstack Software Engineer | Insight Global | [apply ↗](https://www.adzuna.in/details/5999172720?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5999172720?utm_medium=api&` |
 | — | 2026-12-10 | Software Engineer | Microsoft | [apply ↗](https://www.adzuna.in/details/5996271363?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5996271363?utm_medium=api&` |
 | — | 2026-12-10 | AI & Agentic Software Engineer | Eli Lilly and Company | [apply ↗](https://www.adzuna.in/details/5996269871?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5996269871?utm_medium=api&` |
 | — | 2026-12-10 | Intermediate Backend Engineer | Gitlab | [apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8973111002) | `python track.py applied 8973111002` |
