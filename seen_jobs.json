@@ -416,6 +416,10 @@
 "first": "2026-12-01T02:02:34+00:00",
 "sig": "cloudflare|systems engineer ci"
 },
+"https://boards.greenhouse.io/cloudflare/jobs/8472062?gh_jid=8472062": {
+"first": "2026-12-12T05:52:35+00:00",
+"sig": "cloudflare|systems engineer"
+},
 "https://careers-americas.icims.com/jobs/25301/software-engineer/job": {
 "first": "2026-07-12T06:29:34+00:00",
 "sig": "atlassian|software engineer"
@@ -16032,6 +16036,58 @@
 "first": "2026-12-11T10:14:40+00:00",
 "sig": "fiserv|sde"
 },
+"https://www.adzuna.in/details/5999941287?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-12T05:52:35+00:00",
+"sig": "jobgether|software development engineer in test sdet"
+},
+"https://www.adzuna.in/details/5999941316?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-12T05:52:34+00:00",
+"sig": "clearwater analytics|software development engineer"
+},
+"https://www.adzuna.in/details/5999941331?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-12T05:52:35+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/5999941404?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-12T05:52:35+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/5999941422?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-12T05:52:34+00:00",
+"sig": "nice|software engineer cx"
+},
+"https://www.adzuna.in/details/5999941564?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-12T05:52:34+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/6000046246?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-12T05:52:34+00:00",
+"sig": "trigent software private limited|software engineering custom software engineer"
+},
+"https://www.adzuna.in/details/6000046248?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-12T05:52:35+00:00",
+"sig": "trigent software private limited|software engineering custom software engineer"
+},
+"https://www.adzuna.in/details/6000046263?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-12T05:52:34+00:00",
+"sig": "trigent software private limited|software engineering custom software engineer"
+},
+"https://www.adzuna.in/details/6000046286?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-12T05:52:34+00:00",
+"sig": "cyberidentitysolutions|software engineer salesforce development"
+},
+"https://www.adzuna.in/details/6000108832?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-12T05:52:34+00:00",
+"sig": "letitbex ai|compiler software engineer"
+},
+"https://www.adzuna.in/details/6000593204?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-12T05:52:34+00:00",
+"sig": "schneider electric|software engineer middleware development"
+},
+"https://www.adzuna.in/details/6000593215?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-12T05:52:34+00:00",
+"sig": "schneider electric|software engineer middleware development"
+},
 "https://www.adzuna.in/land/ad/5819192387?se=8uEEIv-K8RGbLL45Ug83Nw&utm_medium=api&utm_source=616fbe19&v=3256D90662C75EA8C93EAA709015A5A64BF6A183": {
 "first": "2026-07-29T03:39:48+00:00",
 "sig": "abb|configurator solution specialist full stack"
@@ -17524,6 +17580,10 @@
 "first": "2026-07-20T18:19:55+00:00",
 "sig": "google|software engineer site reliability engineering"
 },
+"https://www.google.com/about/careers/applications/jobs/results/142947946210435782-software-engineer-securityprivacy": {
+"first": "2026-12-12T05:52:35+00:00",
+"sig": "google|software engineer securityprivacy"
+},
 "https://www.google.com/about/careers/applications/jobs/results/143561253581660870-software-engineer-payments": {
 "first": "2026-11-06T15:55:24+00:00",
 "sig": "google|software engineer payments"
@@ -18256,6 +18316,7 @@
 "claims|software engineer": "2026-11-05T21:58:56+00:00",
 "clario|software developer": "2026-10-11T20:17:14+00:00",
 "classavo|full stack engineer": "2026-08-31T16:09:54+00:00",
+"clearwater analytics|software development engineer": "2026-12-12T05:52:34+00:00",
 "clevanoo llc|software development engineer in test i": "2026-09-10T04:43:14+00:00",
 "clickhouse|cloud software engineer observability platform": "2026-07-12T12:26:42+00:00",
 "clickhouse|core software engineer c remote": "2026-07-12T12:26:43+00:00",
@@ -18369,6 +18430,7 @@
 "cutshort lightning|fullstack software engineer": "2026-08-07T13:39:34+00:00",
 "cyberidentitysolutions|full stack backend engineer": "2026-09-18T19:02:12+00:00",
 "cyberidentitysolutions|software engineer retail pos systems": "2026-09-24T19:59:32+00:00",
+"cyberidentitysolutions|software engineer salesforce development": "2026-12-12T05:52:34+00:00",
 "cyberidentitysolutions|software engineer site realibility engineer": "2026-09-23T19:40:58+00:00",
 "daimler truck|dtici dle senior software engineer": "2026-08-27T22:16:07+00:00",
 "dalet|software development engineer in test": "2026-10-11T14:54:53+00:00",
@@ -18612,6 +18674,7 @@
 "google|software engineer phd early career networking start": "2026-07-12T06:29:34+00:00",
 "google|software engineer search": "2026-08-19T16:46:52+00:00",
 "google|software engineer security privacy detection": "2026-11-02T18:21:51+00:00",
+"google|software engineer securityprivacy": "2026-12-12T05:52:35+00:00",
 "google|software engineer securityprivacy gtech": "2026-08-12T13:47:17+00:00",
 "google|software engineer site reliability engineering": "2026-07-20T18:19:55+00:00",
 "google|software engineer spanner data protection infra spanner": "2026-11-24T19:30:03+00:00",
@@ -18771,6 +18834,7 @@
 "jobgether|security software engineer": "2026-09-27T19:45:43+00:00",
 "jobgether|software developer market setup": "2026-11-07T20:14:40+00:00",
 "jobgether|software development engineer in test ai": "2026-11-04T19:45:08+00:00",
+"jobgether|software development engineer in test sdet": "2026-12-12T05:52:35+00:00",
 "jobgether|software engineer": "2026-09-13T18:47:22+00:00",
 "jobgether|software engineer fullstack angular": "2026-07-30T17:48:43+00:00",
 "jobgether|software engineer java and aws": "2026-07-27T04:02:21+00:00",
@@ -18850,6 +18914,7 @@
 "launchdarkly|full stack engineer observability": "2026-07-14T13:22:22+00:00",
 "launchdarkly|sdk software engineer ai": "2026-07-14T13:22:22+00:00",
 "lepton software|geographic information systems engineer": "2026-08-25T13:11:36+00:00",
+"letitbex ai|compiler software engineer": "2026-12-12T05:52:34+00:00",
 "lh2 ai labs|founding member of technical staff rl tasks benchmarks": "2026-11-25T14:21:49+00:00",
 "lifted, an upwork company\u2122|ai software engineer": "2026-09-01T22:36:45+00:00",
 "lifted, an upwork company\u2122|backend software engineer payments": "2026-10-12T17:54:27+00:00",
@@ -19350,6 +19415,7 @@
 "schneider electric|engineer i embedded software design": "2026-09-03T04:33:35+00:00",
 "schneider electric|engineer i embededd software test": "2026-07-21T03:45:19+00:00",
 "schneider electric|expert software engineer ai": "2026-10-15T04:38:58+00:00",
+"schneider electric|software engineer middleware development": "2026-12-12T05:52:34+00:00",
 "scientific games|software engineer": "2026-10-07T05:59:43+00:00",
 "scientific games|software engineer java developer": "2026-10-02T14:44:26+00:00",
 "sciometrix|software engineer fullstack": "2026-10-28T05:42:20+00:00",

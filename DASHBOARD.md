@@ -1,15 +1,19 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-11 10:14 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-12 05:52 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (2014)
+## 🎯 To apply (2018)
 
 _Sorted best-match first when Gemini scoring is on._
 
 | fit | found | role | company | apply | after applying, run |
 |---|---|---|---|---|---|
+| — | 2026-12-12 | Software Engineer - Middleware Development | Schneider Electric | [apply ↗](https://www.adzuna.in/details/6000593215?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6000593215?utm_medium=api&` |
+| — | 2026-12-12 | Software Engineer - Middleware Development | Schneider Electric | [apply ↗](https://www.adzuna.in/details/6000593204?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6000593204?utm_medium=api&` |
+| — | 2026-12-12 | Software Engineer, CX | NICE | [apply ↗](https://www.adzuna.in/details/5999941422?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5999941422?utm_medium=api&` |
+| — | 2026-12-12 | Software Engineer Securityprivacy | Google | [apply ↗](https://www.google.com/about/careers/applications/jobs/results/142947946210435782-software-engineer-securityprivacy) | `python track.py applied 142947946210435782-softwar` |
 | — | 2026-12-11 | Software Developer Engineer | Oracle | [apply ↗](https://www.adzuna.in/details/5999173098?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5999173098?utm_medium=api&` |
 | — | 2026-12-11 | Software Engineer | NetApp | [apply ↗](https://www.adzuna.in/details/5999172851?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5999172851?utm_medium=api&` |
 | — | 2026-12-11 | Fullstack Software Engineer | Insight Global | [apply ↗](https://www.adzuna.in/details/5999172720?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5999172720?utm_medium=api&` |
