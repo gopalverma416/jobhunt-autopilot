@@ -1,10 +1,10 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-13 00:08 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-13 13:27 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (2021)
+## 🎯 To apply (2026)
 
 _Sorted best-match first when Gemini scoring is on._
 
@@ -13,6 +13,11 @@ _Sorted best-match first when Gemini scoring is on._
 | — | 2026-12-13 | iOS Software Engineer | Ivanti | [apply ↗](https://www.adzuna.in/details/6001464607?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6001464607?utm_medium=api&` |
 | — | 2026-12-13 | Customer Journey Labs Software Engineer - AVP | Barclays | [apply ↗](https://www.adzuna.in/details/6001464539?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6001464539?utm_medium=api&` |
 | — | 2026-12-13 | Software Engineer VP | Barclays | [apply ↗](https://www.adzuna.in/details/6001461506?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6001461506?utm_medium=api&` |
+| — | 2026-12-13 | Software Engineer with .Net, React, Azure and AI | UnitedHealth Group | [apply ↗](https://www.adzuna.in/details/6002221104?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6002221104?utm_medium=api&` |
+| — | 2026-12-13 | Application Engineer | Xylem | [apply ↗](https://www.adzuna.in/details/6002220939?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6002220939?utm_medium=api&` |
+| — | 2026-12-13 | Production support/Software Engineer | HSBC | [apply ↗](https://www.adzuna.in/details/6002220800?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6002220800?utm_medium=api&` |
+| — | 2026-12-13 | Full Stack Developer Submission Data and Content Generation & Reuse (AIDCG) - Pharma R&D | Roche | [apply ↗](https://www.adzuna.in/details/6002220545?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6002220545?utm_medium=api&` |
+| — | 2026-12-13 | Software Engineer, Security/Privacy | Google | [apply ↗](https://www.adzuna.in/details/6002219715?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6002219715?utm_medium=api&` |
 | — | 2026-12-12 | Software Engineer - Middleware Development | Schneider Electric | [apply ↗](https://www.adzuna.in/details/6000593215?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6000593215?utm_medium=api&` |
 | — | 2026-12-12 | Software Engineer - Middleware Development | Schneider Electric | [apply ↗](https://www.adzuna.in/details/6000593204?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6000593204?utm_medium=api&` |
 | — | 2026-12-12 | Software Engineer, CX | NICE | [apply ↗](https://www.adzuna.in/details/5999941422?utm_medium=api&utm_source=616fbe19) | `python track.py applied 5999941422?utm_medium=api&` |
