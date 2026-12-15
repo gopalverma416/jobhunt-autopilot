@@ -1,15 +1,18 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-14 06:26 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-15 05:06 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (2031)
+## 🎯 To apply (2034)
 
 _Sorted best-match first when Gemini scoring is on._
 
 | fit | found | role | company | apply | after applying, run |
 |---|---|---|---|---|---|
+| — | 2026-12-15 | Full Stack Developer | ascendion | [apply ↗](https://www.adzuna.in/details/6004571293?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6004571293?utm_medium=api&` |
+| — | 2026-12-15 | Software Engineer (Java) | Acme Services Private Limited | [apply ↗](https://www.adzuna.in/details/6003984242?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6003984242?utm_medium=api&` |
+| — | 2026-12-15 | MES Application Engineer-ECF2 | Bosch | [apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000166937879) | `python track.py applied 744000166937879` |
 | — | 2026-12-14 | Software Engineer - Middleware Development | Schneider Electric | [apply ↗](https://www.adzuna.in/details/6003160651?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6003160651?utm_medium=api&` |
 | — | 2026-12-14 | Software Engineer - Middleware Development | Schneider Electric | [apply ↗](https://www.adzuna.in/details/6003160652?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6003160652?utm_medium=api&` |
 | — | 2026-12-14 | EAD2-JD003 Drive Software Developer | Bosch Group | [apply ↗](https://www.adzuna.in/details/6003041378?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6003041378?utm_medium=api&` |
