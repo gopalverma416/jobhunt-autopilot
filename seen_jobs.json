@@ -192,6 +192,10 @@
 "first": "2026-11-19T01:52:24+00:00",
 "sig": "microsoft|software engineer"
 },
+"https://apply.careers.microsoft.com/careers/job/1970393557138498": {
+"first": "2026-12-16T03:44:11+00:00",
+"sig": "microsoft|software engineer"
+},
 "https://bitwarden.com/careers/7871969003/?gh_jid=7871969003": {
 "first": "2026-09-09T22:33:25+00:00",
 "sig": "bitwarden|software engineer privileged access management pam"
@@ -1408,6 +1412,10 @@
 "first": "2026-07-14T13:22:22+00:00",
 "sig": "dropbox|infrastructure software engineer release systems"
 },
+"https://jobs.dropbox.com/listing/8415561?gh_jid=8415561": {
+"first": "2026-12-16T03:44:10+00:00",
+"sig": "dropbox|backend product software engineer product trust"
+},
 "https://jobs.elastic.co/jobs?gh_jid=8462274&gh_jid=8462274": {
 "first": "2026-12-08T10:55:51+00:00",
 "sig": "elastic|software engineer platform infrastructure"
@@ -1723,6 +1731,10 @@
 "https://jobs.smartrecruiters.com/BoschGroup/744000166937879": {
 "first": "2026-12-15T05:06:56+00:00",
 "sig": "bosch|mes application engineer"
+},
+"https://jobs.smartrecruiters.com/BoschGroup/744000167187116": {
+"first": "2026-12-16T03:44:10+00:00",
+"sig": "bosch|drive software developer"
 },
 "https://jobs.smartrecruiters.com/ServiceNow/744000144386100": {
 "first": "2026-08-19T20:45:35+00:00",
@@ -16256,6 +16268,42 @@
 "first": "2026-12-15T05:06:56+00:00",
 "sig": "ascendion|full stack developer"
 },
+"https://www.adzuna.in/details/6005270988?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-16T03:44:10+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/6005272316?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-16T03:44:10+00:00",
+"sig": "addepar|software engineer trading"
+},
+"https://www.adzuna.in/details/6005272372?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-16T03:44:10+00:00",
+"sig": "huron consulting services|full stack software engineer cloud saas"
+},
+"https://www.adzuna.in/details/6005304957?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-16T03:44:10+00:00",
+"sig": "kloudspot|software engineer graduate engineer backend"
+},
+"https://www.adzuna.in/details/6005337309?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-16T03:44:10+00:00",
+"sig": "trigent software private limited|custom software engineer oracle hcm cloud core hr"
+},
+"https://www.adzuna.in/details/6005337317?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-16T03:44:10+00:00",
+"sig": "trigent software private limited|custom software engineer oracle cloud infrastructure architecture"
+},
+"https://www.adzuna.in/details/6005383125?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-16T03:44:10+00:00",
+"sig": "bosch group|embedded software engineer with automotive ecu product test concepts development and hardware design validation experience"
+},
+"https://www.adzuna.in/details/6005396367?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-16T03:44:10+00:00",
+"sig": "dhl|associate software engineer ai ml engineer"
+},
+"https://www.adzuna.in/details/6005571551?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-16T03:44:10+00:00",
+"sig": "pairsoft|software engineer delphi"
+},
 "https://www.adzuna.in/land/ad/5819192387?se=8uEEIv-K8RGbLL45Ug83Nw&utm_medium=api&utm_source=616fbe19&v=3256D90662C75EA8C93EAA709015A5A64BF6A183": {
 "first": "2026-07-29T03:39:48+00:00",
 "sig": "abb|configurator solution specialist full stack"
@@ -17612,6 +17660,10 @@
 "first": "2026-11-27T13:51:36+00:00",
 "sig": "amazon|software development engineer finance technology"
 },
+"https://www.amazon.jobs/en/jobs/10618709/software-development-engineer-prime-video-linear-experience": {
+"first": "2026-12-16T03:44:10+00:00",
+"sig": "amazon|software development engineer prime video linear experience"
+},
 "https://www.amazon.jobs/en/jobs/10621187/software-development-engineer-ads-ai-core-infra-ads-datalake-advertising-core-infra": {
 "first": "2026-12-04T23:14:57+00:00",
 "sig": "amazon|software development engineer ads ai core infra ads datalake advertising core infra"
@@ -17985,6 +18037,7 @@
 "adci maa 15 sez|quality assurance engineer i amazon payment services": "2026-09-12T12:10:19+00:00",
 "adci maa 15 sez|software development engineer alexa audio alexa audio": "2026-07-14T12:15:30+00:00",
 "adci maa 15 sez|software development engineer alexa connections": "2026-08-28T11:23:38+00:00",
+"addepar|software engineer trading": "2026-12-16T03:44:10+00:00",
 "addverb technologies|robotics software engineer advanced robotics": "2026-07-16T03:37:38+00:00",
 "aditi tech consulting private limited|embedded software developer": "2026-07-18T03:32:23+00:00",
 "aditi tech consulting private limited|java software engineer": "2026-09-04T04:33:46+00:00",
@@ -18141,6 +18194,7 @@
 "amazon|software development engineer payroll tech": "2026-08-14T17:11:35+00:00",
 "amazon|software development engineer paysec storesec": "2026-11-23T07:38:32+00:00",
 "amazon|software development engineer prime video experience tech": "2026-10-23T13:26:45+00:00",
+"amazon|software development engineer prime video linear experience": "2026-12-16T03:44:10+00:00",
 "amazon|software development engineer prime video linear prime video": "2026-08-10T09:48:02+00:00",
 "amazon|software development engineer prime video live events publishing": "2026-07-12T06:29:34+00:00",
 "amazon|software development engineer prime video live events sports data platform": "2026-09-22T19:44:50+00:00",
@@ -18340,6 +18394,7 @@
 "booking holdings|software engineer integration": "2026-07-28T03:35:25+00:00",
 "bosch group|c c communication gateway software engineer": "2026-08-04T10:49:53+00:00",
 "bosch group|drive software developer": "2026-12-14T06:26:25+00:00",
+"bosch group|embedded software engineer with automotive ecu product test concepts development and hardware design validation experience": "2026-12-16T03:44:10+00:00",
 "bosch group|generative ai agent systems engineer": "2026-11-28T00:02:18+00:00",
 "bosch group|ms ehs embedded software engineer ccs": "2026-11-11T16:10:04+00:00",
 "bosch|ai backend software engineer intellectual property rights python fastapi genai": "2026-11-18T07:28:59+00:00",
@@ -18629,6 +18684,7 @@
 "deutsche bank|automation tester sdet software development engineer in test": "2026-11-28T16:53:16+00:00",
 "deutsche bank|gcp full stack data ai engineer as": "2026-10-02T05:37:31+00:00",
 "deutsche bank|sas dms dbdocstore full stack engineer as": "2026-11-28T00:02:19+00:00",
+"dhl|associate software engineer ai ml engineer": "2026-12-16T03:44:10+00:00",
 "diagrid|fullstack software engineer": "2026-10-31T14:32:03+00:00",
 "diebold|advanced software engineer": "2026-08-13T02:47:36+00:00",
 "digicert|software engineer": "2026-09-04T18:59:34+00:00",
@@ -18647,6 +18703,7 @@
 "dp world|group sde i zodiac accelerated rollout": "2026-10-10T20:04:02+00:00",
 "dp world|performance engineer i": "2026-08-07T00:55:23+00:00",
 "drip capital|software development engineer i sde i": "2026-11-23T20:13:43+00:00",
+"dropbox|backend product software engineer product trust": "2026-12-16T03:44:10+00:00",
 "dropbox|frontend product software engineer design systems": "2026-07-14T13:22:21+00:00",
 "dropbox|infrastructure software engineer": "2026-07-14T13:22:22+00:00",
 "dropbox|infrastructure software engineer release systems": "2026-07-14T13:22:22+00:00",
@@ -18957,6 +19014,7 @@
 "hudson manpower|full stack software engineer angular and python years of exp": "2026-08-08T05:09:45+00:00",
 "humancloud technology pvt ltd|python fullstack developer": "2026-10-07T15:33:22+00:00",
 "huntingcube recruitment solutions|software engineer fullstack backend": "2026-10-27T20:42:15+00:00",
+"huron consulting services|full stack software engineer cloud saas": "2026-12-16T03:44:10+00:00",
 "hyderabad office|associate software engineer direct contract": "2026-08-02T17:15:45+00:00",
 "hyland|software engineer c ai": "2026-08-10T05:44:13+00:00",
 "hyperproof|software engineer risk management": "2026-10-18T12:36:50+00:00",
@@ -19384,6 +19442,7 @@
 "otelier.io|software engineer": "2026-10-23T19:57:27+00:00",
 "otis elevator company|associate engineer": "2026-07-23T06:40:12+00:00",
 "paathz|software engineer ai algorithm": "2026-09-07T19:58:18+00:00",
+"pairsoft|software engineer delphi": "2026-12-16T03:44:10+00:00",
 "palo alto networks|application engineer": "2026-08-15T08:45:06+00:00",
 "pani|software engineer": "2026-07-27T11:39:34+00:00",
 "par technology|software engineer i": "2026-10-01T15:27:27+00:00",
@@ -19842,6 +19901,8 @@
 "trigent software private limited|custom software engineer microsoft azure paas": "2026-08-07T00:55:22+00:00",
 "trigent software private limited|custom software engineer node js": "2026-07-24T21:20:45+00:00",
 "trigent software private limited|custom software engineer oracle agile plm": "2026-10-13T19:17:27+00:00",
+"trigent software private limited|custom software engineer oracle cloud infrastructure architecture": "2026-12-16T03:44:10+00:00",
+"trigent software private limited|custom software engineer oracle hcm cloud core hr": "2026-12-16T03:44:10+00:00",
 "trigent software private limited|custom software engineer performance testing strategy": "2026-08-11T21:04:28+00:00",
 "trigent software private limited|custom software engineer php": "2026-09-10T19:07:28+00:00",
 "trigent software private limited|custom software engineer php programming language": "2026-09-01T19:23:46+00:00",
