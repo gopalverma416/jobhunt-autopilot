@@ -1,10 +1,10 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-16 15:24 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-16 23:03 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (2041)
+## 🎯 To apply (2043)
 
 _Sorted best-match first when Gemini scoring is on._
 
@@ -17,6 +17,8 @@ _Sorted best-match first when Gemini scoring is on._
 | — | 2026-12-16 | EAD2-JD003 Drive Software Developer | Bosch | [apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167187116) | `python track.py applied 744000167187116` |
 | — | 2026-12-16 | Software Engineer - JAVA | Barclays | [apply ↗](https://www.adzuna.in/details/6006342192?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6006342192?utm_medium=api&` |
 | — | 2026-12-16 | Software Development Engineer, Prime Video - Linear Experience | Amazon Dev Center India - Hyderabad | [apply ↗](https://www.adzuna.in/details/6006334690?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6006334690?utm_medium=api&` |
+| — | 2026-12-16 | Software Engineer, VP | Natwest Group | [apply ↗](https://www.adzuna.in/details/6006956254?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6006956254?utm_medium=api&` |
+| — | 2026-12-16 | Full-Stack Developer | Inspira Education | [apply ↗](https://www.adzuna.in/details/6006956141?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6006956141?utm_medium=api&` |
 | — | 2026-12-15 | Full Stack Developer | ascendion | [apply ↗](https://www.adzuna.in/details/6004571293?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6004571293?utm_medium=api&` |
 | — | 2026-12-15 | Software Engineer (Java) | Acme Services Private Limited | [apply ↗](https://www.adzuna.in/details/6003984242?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6003984242?utm_medium=api&` |
 | — | 2026-12-15 | MES Application Engineer-ECF2 | Bosch | [apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000166937879) | `python track.py applied 744000166937879` |
