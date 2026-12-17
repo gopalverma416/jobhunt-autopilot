@@ -1,10 +1,10 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-17 15:04 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-17 20:34 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (2049)
+## 🎯 To apply (2052)
 
 _Sorted best-match first when Gemini scoring is on._
 
@@ -16,6 +16,9 @@ _Sorted best-match first when Gemini scoring is on._
 | — | 2026-12-17 | Software Engineer | Robinhood | [apply ↗](https://www.adzuna.in/details/6008303331?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6008303331?utm_medium=api&` |
 | — | 2026-12-17 | Software Engineer, Credit Cards & Banking Platform | Robinhood | [apply ↗](https://www.adzuna.in/details/6008303306?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6008303306?utm_medium=api&` |
 | — | 2026-12-17 | Software Engineer-Java Full stack | Netsmart India | [apply ↗](https://www.adzuna.in/details/6008253427?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6008253427?utm_medium=api&` |
+| — | 2026-12-17 | Software Engineer - Support Tools | Glean | [apply ↗](https://www.adzuna.in/details/6008613952?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6008613952?utm_medium=api&` |
+| — | 2026-12-17 | Software Engineer (2-4 yrs in ReactJS/NextJS & Java- full stack role) | Gartner | [apply ↗](https://www.adzuna.in/details/6008612934?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6008612934?utm_medium=api&` |
+| — | 2026-12-17 | Software Engineer – Mainframe AVP | Barclays | [apply ↗](https://www.adzuna.in/details/6008612589?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6008612589?utm_medium=api&` |
 | — | 2026-12-16 | Associate Software Engineer - AI/ML Engineer | DHL | [apply ↗](https://www.adzuna.in/details/6005396367?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6005396367?utm_medium=api&` |
 | — | 2026-12-16 | Embedded Software Engineer with Automotive ECU product test concepts development and Hardware design validation experience | Bosch Group | [apply ↗](https://www.adzuna.in/details/6005383125?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6005383125?utm_medium=api&` |
 | — | 2026-12-16 | Software Engineer / Graduate Engineer – Backend | Kloudspot | [apply ↗](https://www.adzuna.in/details/6005304957?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6005304957?utm_medium=api&` |
