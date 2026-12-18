@@ -1,16 +1,19 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-18 15:00 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-18 20:31 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (2053)
+## 🎯 To apply (2056)
 
 _Sorted best-match first when Gemini scoring is on._
 
 | fit | found | role | company | apply | after applying, run |
 |---|---|---|---|---|---|
 | — | 2026-12-18 | Software Engineer – Full Stack (Python / React) | SAM Manpower and Career Services LLP | [apply ↗](https://www.adzuna.in/details/6009134314?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6009134314?utm_medium=api&` |
+| — | 2026-12-18 | Software Engineer - PBI Data Analytics | Barclays | [apply ↗](https://www.adzuna.in/details/6009980448?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6009980448?utm_medium=api&` |
+| — | 2026-12-18 | Software Engineer, Application Security | Cloudflare | [apply ↗](https://boards.greenhouse.io/cloudflare/jobs/8495452?gh_jid=8495452) | `python track.py applied 8495452?gh_jid=8495452` |
+| — | 2026-12-18 | Software Engineer (L2) Supernetwork | Twilio | [apply ↗](https://job-boards.greenhouse.io/twilio/jobs/8494651) | `python track.py applied 8494651` |
 | — | 2026-12-17 | Java Fullstack Engineer | ascendion | [apply ↗](https://www.adzuna.in/details/6007657683?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6007657683?utm_medium=api&` |
 | — | 2026-12-17 | Software Engineer | IBM | [apply ↗](https://www.adzuna.in/details/6007657676?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6007657676?utm_medium=api&` |
 | — | 2026-12-17 | Software Engineer (AI / Automation) | Versatile.club | [apply ↗](https://www.adzuna.in/details/6007651441?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6007651441?utm_medium=api&` |

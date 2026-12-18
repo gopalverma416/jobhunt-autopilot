@@ -424,6 +424,10 @@
 "first": "2026-12-12T05:52:35+00:00",
 "sig": "cloudflare|systems engineer"
 },
+"https://boards.greenhouse.io/cloudflare/jobs/8495452?gh_jid=8495452": {
+"first": "2026-12-18T20:31:05+00:00",
+"sig": "cloudflare|software engineer application security"
+},
 "https://careers-americas.icims.com/jobs/25301/software-engineer/job": {
 "first": "2026-07-12T06:29:34+00:00",
 "sig": "atlassian|software engineer"
@@ -1063,6 +1067,10 @@
 "https://job-boards.greenhouse.io/twilio/jobs/8476924": {
 "first": "2026-12-13T00:08:14+00:00",
 "sig": "twilio|software engineer"
+},
+"https://job-boards.greenhouse.io/twilio/jobs/8494651": {
+"first": "2026-12-18T20:31:05+00:00",
+"sig": "twilio|software engineer supernetwork"
 },
 "https://job-boards.greenhouse.io/vercel/jobs/5179639004": {
 "first": "2026-07-14T13:22:24+00:00",
@@ -16548,6 +16556,26 @@
 "first": "2026-12-18T05:22:45+00:00",
 "sig": "nike inc.|software engineer ii sap billing pricing itc"
 },
+"https://www.adzuna.in/details/6009978450?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-18T20:31:05+00:00",
+"sig": "viavi solutions|full stack software engineer"
+},
+"https://www.adzuna.in/details/6009978621?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-18T20:31:05+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/6009979215?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-18T20:31:05+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/6009980448?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-18T20:31:05+00:00",
+"sig": "barclays|software engineer pbi data analytics"
+},
+"https://www.adzuna.in/details/6009981053?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-18T20:31:05+00:00",
+"sig": "maersk|software engineer"
+},
 "https://www.adzuna.in/land/ad/5819192387?se=8uEEIv-K8RGbLL45Ug83Nw&utm_medium=api&utm_source=616fbe19&v=3256D90662C75EA8C93EAA709015A5A64BF6A183": {
 "first": "2026-07-29T03:39:48+00:00",
 "sig": "abb|configurator solution specialist full stack"
@@ -17944,6 +17972,10 @@
 "first": "2026-12-13T13:27:41+00:00",
 "sig": "amazon|software development engineer time pay innovation"
 },
+"https://www.amazon.jobs/en/jobs/10633418/software-development-engineer-alexa-endpoint-experiences": {
+"first": "2026-12-18T20:31:05+00:00",
+"sig": "amazon|software development engineer alexa endpoint experiences"
+},
 "https://www.axonius.com/company/careers/open-jobs?gh_jid=7818971003": {
 "first": "2026-07-30T10:34:34+00:00",
 "sig": "axonius|backend engineer s o paulo"
@@ -18372,6 +18404,7 @@
 "amazon|software development engineer alexa connections": "2026-07-21T17:45:43+00:00",
 "amazon|software development engineer alexa connectivity devices": "2026-11-04T19:45:08+00:00",
 "amazon|software development engineer alexa customers technology": "2026-08-14T17:11:35+00:00",
+"amazon|software development engineer alexa endpoint experiences": "2026-12-18T20:31:05+00:00",
 "amazon|software development engineer alexa for shopping": "2026-09-24T13:33:16+00:00",
 "amazon|software development engineer am tools iss": "2026-07-12T06:29:34+00:00",
 "amazon|software development engineer amazon": "2026-08-07T00:55:23+00:00",
@@ -18827,6 +18860,7 @@
 "cloudflare|hardware systems engineer hardware tools firmware": "2026-11-05T00:54:03+00:00",
 "cloudflare|hardware systems engineer tooling": "2026-11-19T01:52:24+00:00",
 "cloudflare|software engineer": "2026-08-14T09:20:49+00:00",
+"cloudflare|software engineer application security": "2026-12-18T20:31:05+00:00",
 "cloudflare|software engineer cdn configuration group": "2026-09-17T13:27:40+00:00",
 "cloudflare|software engineer cloudflare for saas": "2026-12-01T02:02:34+00:00",
 "cloudflare|software engineer cloudflare network interconnect": "2026-07-29T21:12:49+00:00",
@@ -20307,6 +20341,7 @@
 "version 1|ai full stack engineer": "2026-08-14T09:20:49+00:00",
 "vertiv group|engineer i electrical electronics engineering ix": "2026-08-18T16:48:26+00:00",
 "viasat|software engineer java kubernetes": "2026-10-01T15:27:27+00:00",
+"viavi solutions|full stack software engineer": "2026-12-18T20:31:05+00:00",
 "vida digital identity|software engineer android": "2026-08-24T16:55:28+00:00",
 "vikash technologies|full stack developer react js node js": "2026-11-26T13:54:17+00:00",
 "vikash technologies|python full stack ai engineer": "2026-11-11T16:10:04+00:00",
