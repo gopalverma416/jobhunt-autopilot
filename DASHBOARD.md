@@ -1,10 +1,10 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-19 14:10 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-19 19:50 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (2062)
+## 🎯 To apply (2064)
 
 _Sorted best-match first when Gemini scoring is on._
 
@@ -16,6 +16,8 @@ _Sorted best-match first when Gemini scoring is on._
 | — | 2026-12-19 | C++ Software Engineer / Core Development | Jump Trading | [apply ↗](https://www.adzuna.in/details/6011189413?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6011189413?utm_medium=api&` |
 | — | 2026-12-19 | Software Engineer, Cloud Infrastructure - Platform Foundations | Block | [apply ↗](https://www.adzuna.in/details/6011189003?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6011189003?utm_medium=api&` |
 | — | 2026-12-19 | SDE - Customer Engineering / Automation Testing - Selenium / Pre-sales & Post-sales | BrowserStack | [apply ↗](https://remoteOK.com/remote-jobs/remote-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139234) | `python track.py applied remote-sde-customer-engine` |
+| — | 2026-12-19 | Associate Software Engineer GTMS | Vistex Career | [apply ↗](https://www.adzuna.in/details/6011426977?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6011426977?utm_medium=api&` |
+| — | 2026-12-19 | FullStack Developer | Becton Dickinson Medical Devices | [apply ↗](https://www.adzuna.in/details/6011424627?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6011424627?utm_medium=api&` |
 | — | 2026-12-18 | Software Engineer – Full Stack (Python / React) | SAM Manpower and Career Services LLP | [apply ↗](https://www.adzuna.in/details/6009134314?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6009134314?utm_medium=api&` |
 | — | 2026-12-18 | Software Engineer - PBI Data Analytics | Barclays | [apply ↗](https://www.adzuna.in/details/6009980448?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6009980448?utm_medium=api&` |
 | — | 2026-12-18 | Software Engineer, Application Security | Cloudflare | [apply ↗](https://boards.greenhouse.io/cloudflare/jobs/8495452?gh_jid=8495452) | `python track.py applied 8495452?gh_jid=8495452` |
