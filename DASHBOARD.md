@@ -1,10 +1,10 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-20 14:32 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-20 20:04 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (2068)
+## 🎯 To apply (2071)
 
 _Sorted best-match first when Gemini scoring is on._
 
@@ -12,6 +12,9 @@ _Sorted best-match first when Gemini scoring is on._
 |---|---|---|---|---|---|
 | — | 2026-12-20 | Freshers Software Engineer in Hyderabad | MAK | [apply ↗](https://www.adzuna.in/details/6011818346?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6011818346?utm_medium=api&` |
 | — | 2026-12-20 | Software Engineer - Data & AI Products | IBM | [apply ↗](https://www.adzuna.in/details/6012046074?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6012046074?utm_medium=api&` |
+| — | 2026-12-20 | Junior Software Engineer - Fullstack | Flight Centre | [apply ↗](https://www.adzuna.in/details/6012642034?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6012642034?utm_medium=api&` |
+| — | 2026-12-20 | Software Engineer AI | Barclays | [apply ↗](https://www.adzuna.in/details/6012640669?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6012640669?utm_medium=api&` |
+| — | 2026-12-20 | Full stack Engineer 4A | Genpact | [apply ↗](https://www.adzuna.in/details/6012640386?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6012640386?utm_medium=api&` |
 | — | 2026-12-19 | Software Engineer - OSS/BSS | Capgemini Engineering | [apply ↗](https://www.adzuna.in/details/6010139174?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6010139174?utm_medium=api&` |
 | — | 2026-12-19 | Python FullStack Developer | Cybotrix Technologies Pvt Ltd | [apply ↗](https://www.adzuna.in/details/6011216177?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6011216177?utm_medium=api&` |
 | — | 2026-12-19 | Software Engineer | Robinhood | [apply ↗](https://www.adzuna.in/details/6011189814?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6011189814?utm_medium=api&` |
