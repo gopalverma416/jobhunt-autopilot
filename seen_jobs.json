@@ -16660,9 +16660,17 @@
 "first": "2026-12-19T19:50:06+00:00",
 "sig": "accenture|custom software engineer"
 },
+"https://www.adzuna.in/details/6011426772?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-20T05:00:01+00:00",
+"sig": "accenture|custom software engineer"
+},
 "https://www.adzuna.in/details/6011426977?utm_medium=api&utm_source=616fbe19": {
 "first": "2026-12-19T19:50:06+00:00",
 "sig": "vistex career|associate software engineer gtms"
+},
+"https://www.adzuna.in/details/6011488544?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-20T05:00:01+00:00",
+"sig": "trigent software private limited|custom software engineer jakarta ee"
 },
 "https://www.adzuna.in/details/6011588820?utm_medium=api&utm_source=616fbe19": {
 "first": "2026-12-19T23:01:10+00:00",
@@ -16675,6 +16683,10 @@
 "https://www.adzuna.in/details/6011588891?utm_medium=api&utm_source=616fbe19": {
 "first": "2026-12-19T23:01:10+00:00",
 "sig": "veeva systems|associate software engineer test automation"
+},
+"https://www.adzuna.in/details/6011818346?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-20T05:00:01+00:00",
+"sig": "mak|freshers software engineer in hyderabad"
 },
 "https://www.adzuna.in/land/ad/5819192387?se=8uEEIv-K8RGbLL45Ug83Nw&utm_medium=api&utm_source=616fbe19&v=3256D90662C75EA8C93EAA709015A5A64BF6A183": {
 "first": "2026-07-29T03:39:48+00:00",
@@ -20308,6 +20320,7 @@
 "trigent software private limited|custom software engineer data engineering": "2026-12-10T19:42:06+00:00",
 "trigent software private limited|custom software engineer devops": "2026-09-07T19:58:17+00:00",
 "trigent software private limited|custom software engineer google bigquery": "2026-08-17T20:43:33+00:00",
+"trigent software private limited|custom software engineer jakarta ee": "2026-12-20T05:00:01+00:00",
 "trigent software private limited|custom software engineer java full stack development": "2026-07-23T21:28:42+00:00",
 "trigent software private limited|custom software engineer kinaxis": "2026-12-15T05:06:56+00:00",
 "trigent software private limited|custom software engineer microsoft asp net": "2026-09-27T05:18:43+00:00",

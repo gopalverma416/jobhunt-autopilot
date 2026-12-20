@@ -1,15 +1,16 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-19 23:01 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-20 05:00 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (2066)
+## 🎯 To apply (2067)
 
 _Sorted best-match first when Gemini scoring is on._
 
 | fit | found | role | company | apply | after applying, run |
 |---|---|---|---|---|---|
+| — | 2026-12-20 | Freshers Software Engineer in Hyderabad | MAK | [apply ↗](https://www.adzuna.in/details/6011818346?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6011818346?utm_medium=api&` |
 | — | 2026-12-19 | Software Engineer - OSS/BSS | Capgemini Engineering | [apply ↗](https://www.adzuna.in/details/6010139174?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6010139174?utm_medium=api&` |
 | — | 2026-12-19 | Python FullStack Developer | Cybotrix Technologies Pvt Ltd | [apply ↗](https://www.adzuna.in/details/6011216177?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6011216177?utm_medium=api&` |
 | — | 2026-12-19 | Software Engineer | Robinhood | [apply ↗](https://www.adzuna.in/details/6011189814?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6011189814?utm_medium=api&` |
