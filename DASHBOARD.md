@@ -1,15 +1,17 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-20 23:34 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-21 05:40 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (2071)
+## 🎯 To apply (2073)
 
 _Sorted best-match first when Gemini scoring is on._
 
 | fit | found | role | company | apply | after applying, run |
 |---|---|---|---|---|---|
+| — | 2026-12-21 | Software Engineer, PHP(Laravel) | N-able | [apply ↗](https://www.adzuna.in/details/6013130687?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6013130687?utm_medium=api&` |
+| — | 2026-12-21 | Specialist, Software Engineer - Java Microservices | Nationwide | [apply ↗](https://www.adzuna.in/details/6013130618?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6013130618?utm_medium=api&` |
 | — | 2026-12-20 | Freshers Software Engineer in Hyderabad | MAK | [apply ↗](https://www.adzuna.in/details/6011818346?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6011818346?utm_medium=api&` |
 | — | 2026-12-20 | Software Engineer - Data & AI Products | IBM | [apply ↗](https://www.adzuna.in/details/6012046074?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6012046074?utm_medium=api&` |
 | — | 2026-12-20 | Junior Software Engineer - Fullstack | Flight Centre | [apply ↗](https://www.adzuna.in/details/6012642034?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6012642034?utm_medium=api&` |
