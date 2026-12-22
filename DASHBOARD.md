@@ -1,16 +1,20 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-22 11:37 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-22 19:19 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (2076)
+## 🎯 To apply (2080)
 
 _Sorted best-match first when Gemini scoring is on._
 
 | fit | found | role | company | apply | after applying, run |
 |---|---|---|---|---|---|
 | — | 2026-12-22 | Software Engineer (AI / Automation) | Versatile.club | [apply ↗](https://www.adzuna.in/details/6016552925?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6016552925?utm_medium=api&` |
+| — | 2026-12-22 | Software Engineer I | ConnectWise | [apply ↗](https://www.adzuna.in/details/6017340116?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6017340116?utm_medium=api&` |
+| — | 2026-12-22 | Application Software Engineer 1 | Oracle | [apply ↗](https://www.adzuna.in/details/6017338262?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6017338262?utm_medium=api&` |
+| — | 2026-12-22 | Backend Engineer | dentsu | [apply ↗](https://www.adzuna.in/details/6017337774?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6017337774?utm_medium=api&` |
+| — | 2026-12-22 | Software Engineer, Client Infrastructure | Braintrust | [apply ↗](https://jobs.ashbyhq.com/Braintrust/6f10c118-8268-49ec-8ba6-80dc5adaa4f8) | `python track.py applied 6f10c118-8268-49ec-8ba6-80` |
 | — | 2026-12-21 | Software Engineer, PHP(Laravel) | N-able | [apply ↗](https://www.adzuna.in/details/6013130687?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6013130687?utm_medium=api&` |
 | — | 2026-12-21 | Specialist, Software Engineer - Java Microservices | Nationwide | [apply ↗](https://www.adzuna.in/details/6013130618?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6013130618?utm_medium=api&` |
 | — | 2026-12-21 | Backend Software Engineer | Playpower Labs | [apply ↗](https://www.adzuna.in/details/6016081536?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6016081536?utm_medium=api&` |
