@@ -1,10 +1,10 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-23 11:28 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-23 18:59 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (2084)
+## 🎯 To apply (2088)
 
 _Sorted best-match first when Gemini scoring is on._
 
@@ -14,6 +14,10 @@ _Sorted best-match first when Gemini scoring is on._
 | — | 2026-12-23 | Software Engineer-Computer Vision | Stryker | [apply ↗](https://www.adzuna.in/details/6017999277?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6017999277?utm_medium=api&` |
 | — | 2026-12-23 | Software Engineer | GE Vernova | [apply ↗](https://www.adzuna.in/details/6017993970?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6017993970?utm_medium=api&` |
 | — | 2026-12-23 | Software Engineer Knowledge Catalog Data Products | Google | [apply ↗](https://www.google.com/about/careers/applications/jobs/results/118668749489218246-software-engineer-knowledge-catalog-data-products) | `python track.py applied 118668749489218246-softwar` |
+| — | 2026-12-23 | Software Development Engineer - Backend | Jobgether | [apply ↗](https://www.adzuna.in/details/6018613263?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6018613263?utm_medium=api&` |
+| — | 2026-12-23 | Software Development Engineer in Test (SDET) | Zensar Technologies | [apply ↗](https://www.adzuna.in/details/6018612719?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6018612719?utm_medium=api&` |
+| — | 2026-12-23 | Software Engineer | BP | [apply ↗](https://www.adzuna.in/details/6018612560?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6018612560?utm_medium=api&` |
+| — | 2026-12-23 | Software Engineer | Southwest Airlines | [apply ↗](https://www.adzuna.in/details/6018611763?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6018611763?utm_medium=api&` |
 | — | 2026-12-22 | Software Engineer (AI / Automation) | Versatile.club | [apply ↗](https://www.adzuna.in/details/6016552925?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6016552925?utm_medium=api&` |
 | — | 2026-12-22 | Software Engineer I | ConnectWise | [apply ↗](https://www.adzuna.in/details/6017340116?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6017340116?utm_medium=api&` |
 | — | 2026-12-22 | Application Software Engineer 1 | Oracle | [apply ↗](https://www.adzuna.in/details/6017338262?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6017338262?utm_medium=api&` |
