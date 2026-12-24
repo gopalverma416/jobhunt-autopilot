@@ -1,15 +1,16 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-23 18:59 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-24 00:21 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (2088)
+## 🎯 To apply (2089)
 
 _Sorted best-match first when Gemini scoring is on._
 
 | fit | found | role | company | apply | after applying, run |
 |---|---|---|---|---|---|
+| — | 2026-12-24 | Back End Software Engineer | SLB | [apply ↗](https://www.adzuna.in/details/6018755668?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6018755668?utm_medium=api&` |
 | — | 2026-12-23 | Trainee - Full Stack .Net Developer | Sectona | [apply ↗](https://www.adzuna.in/details/6017416138?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6017416138?utm_medium=api&` |
 | — | 2026-12-23 | Software Engineer-Computer Vision | Stryker | [apply ↗](https://www.adzuna.in/details/6017999277?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6017999277?utm_medium=api&` |
 | — | 2026-12-23 | Software Engineer | GE Vernova | [apply ↗](https://www.adzuna.in/details/6017993970?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6017993970?utm_medium=api&` |
