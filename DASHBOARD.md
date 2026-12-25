@@ -1,15 +1,16 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-24 18:44 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-25 00:15 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (2090)
+## 🎯 To apply (2091)
 
 _Sorted best-match first when Gemini scoring is on._
 
 | fit | found | role | company | apply | after applying, run |
 |---|---|---|---|---|---|
+| — | 2026-12-25 | Software Engineer (AI SRE Engineer) | NielsenIQ | [apply ↗](https://www.adzuna.in/details/6020173082?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6020173082?utm_medium=api&` |
 | — | 2026-12-24 | Back End Software Engineer | SLB | [apply ↗](https://www.adzuna.in/details/6018755668?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6018755668?utm_medium=api&` |
 | — | 2026-12-24 | Software Engineer in Test | SentinelOne | [apply ↗](https://www.adzuna.in/details/6020033057?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6020033057?utm_medium=api&` |
 | — | 2026-12-23 | Trainee - Full Stack .Net Developer | Sectona | [apply ↗](https://www.adzuna.in/details/6017416138?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6017416138?utm_medium=api&` |
