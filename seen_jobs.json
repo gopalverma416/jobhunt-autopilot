@@ -17152,6 +17152,10 @@
 "first": "2026-12-24T18:44:21+00:00",
 "sig": "accenture|custom software engineer"
 },
+"https://www.adzuna.in/details/6020154415?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-25T06:11:19+00:00",
+"sig": "trigent software private limited|packaged saas application engineer"
+},
 "https://www.adzuna.in/details/6020154425?utm_medium=api&utm_source=616fbe19": {
 "first": "2026-12-25T00:15:01+00:00",
 "sig": "trigent software private limited|software engineering custom software engineer"
@@ -17175,6 +17179,14 @@
 "https://www.adzuna.in/details/6020185312?utm_medium=api&utm_source=616fbe19": {
 "first": "2026-12-25T00:15:00+00:00",
 "sig": "advance auto parts|software developer"
+},
+"https://www.adzuna.in/details/6020366099?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-25T06:11:19+00:00",
+"sig": "siemens healthineers|software developer c"
+},
+"https://www.adzuna.in/details/6020366116?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-25T06:11:19+00:00",
+"sig": "siemens healthineers|software developer c python"
 },
 "https://www.adzuna.in/land/ad/5819192387?se=8uEEIv-K8RGbLL45Ug83Nw&utm_medium=api&utm_source=616fbe19&v=3256D90662C75EA8C93EAA709015A5A64BF6A183": {
 "first": "2026-07-29T03:39:48+00:00",
@@ -20894,6 +20906,7 @@
 "trigent software private limited|java full stack": "2026-10-14T20:12:06+00:00",
 "trigent software private limited|net full stack developer": "2026-08-12T21:03:12+00:00",
 "trigent software private limited|packaged or software as a service application engineer oracle adf": "2026-11-05T21:58:56+00:00",
+"trigent software private limited|packaged saas application engineer": "2026-12-25T06:11:19+00:00",
 "trigent software private limited|python langchain langgraph software engineer": "2026-08-26T23:33:03+00:00",
 "trigent software private limited|python software engineer": "2026-11-21T01:31:11+00:00",
 "trigent software private limited|software engineer": "2026-07-22T21:30:31+00:00",
