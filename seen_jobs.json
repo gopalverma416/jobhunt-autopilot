@@ -17388,6 +17388,50 @@
 "first": "2026-12-26T05:53:09+00:00",
 "sig": "emerson|applications and systems engineer"
 },
+"https://www.adzuna.in/details/6021618186?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-26T14:54:28+00:00",
+"sig": "microsoft corporation|software engineer"
+},
+"https://www.adzuna.in/details/6021618530?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-26T14:54:28+00:00",
+"sig": "pitney bowes|advisory software engineer"
+},
+"https://www.adzuna.in/details/6021618640?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-26T14:54:28+00:00",
+"sig": "cargill|software engineer erp"
+},
+"https://www.adzuna.in/details/6021836025?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-26T14:54:28+00:00",
+"sig": "surpluss|full stack software engineer"
+},
+"https://www.adzuna.in/details/6021850446?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-26T14:54:28+00:00",
+"sig": "anza|software engineer runtime jit vm"
+},
+"https://www.adzuna.in/details/6021850473?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-26T14:54:27+00:00",
+"sig": "trm labs|software engineer marketing ai automation"
+},
+"https://www.adzuna.in/details/6021850585?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-26T14:54:27+00:00",
+"sig": "goldman sachs|identity access management engineering software engineer vice president"
+},
+"https://www.adzuna.in/details/6021850660?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-26T14:54:27+00:00",
+"sig": "goldman sachs|identity access management engineering software engineer associate"
+},
+"https://www.adzuna.in/details/6021850686?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-26T14:54:27+00:00",
+"sig": "goldman sachs|engineering identity access management engineering software engineer associate"
+},
+"https://www.adzuna.in/details/6021850697?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-26T14:54:27+00:00",
+"sig": "goldman sachs|engineering identity access management engineering software engineer vice president dallas"
+},
+"https://www.adzuna.in/details/6021850717?utm_medium=api&utm_source=616fbe19": {
+"first": "2026-12-26T14:54:27+00:00",
+"sig": "stripe|backend engineer datalake"
+},
 "https://www.adzuna.in/land/ad/5819192387?se=8uEEIv-K8RGbLL45Ug83Nw&utm_medium=api&utm_source=616fbe19&v=3256D90662C75EA8C93EAA709015A5A64BF6A183": {
 "first": "2026-07-29T03:39:48+00:00",
 "sig": "abb|configurator solution specialist full stack"
@@ -19359,6 +19403,7 @@
 "anyscale|software engineer ray data": "2026-07-29T03:39:48+00:00",
 "anyscale|software engineer ray serve": "2026-07-14T14:05:09+00:00",
 "anyscale|software engineer site reliability engineer": "2026-08-25T16:55:36+00:00",
+"anza|software engineer runtime jit vm": "2026-12-26T14:54:28+00:00",
 "anza|software engineer storage": "2026-11-06T15:55:24+00:00",
 "appfire|software engineer": "2026-08-23T13:01:55+00:00",
 "apple|integration engineering software engineer": "2026-10-28T15:06:38+00:00",
@@ -19587,6 +19632,7 @@
 "cargill|software engineer": "2026-07-26T06:48:58+00:00",
 "cargill|software engineer ag trade": "2026-07-27T07:51:31+00:00",
 "cargill|software engineer ag trading": "2026-10-21T13:48:23+00:00",
+"cargill|software engineer erp": "2026-12-26T14:54:28+00:00",
 "cargill|software engineer food": "2026-07-19T06:43:12+00:00",
 "cashfree payments india|software development engineer": "2026-11-21T21:39:40+00:00",
 "caterpillar, inc.|software engineer net developer with azure": "2026-11-17T13:26:33+00:00",
@@ -20034,6 +20080,10 @@
 "globallogic|software engineer": "2026-09-15T13:33:44+00:00",
 "glory|software engineer associate": "2026-12-04T01:05:00+00:00",
 "goldman sachs|compliance engineering software engineer associate bengaluru": "2026-09-16T04:49:24+00:00",
+"goldman sachs|engineering identity access management engineering software engineer associate": "2026-12-26T14:54:27+00:00",
+"goldman sachs|engineering identity access management engineering software engineer vice president dallas": "2026-12-26T14:54:27+00:00",
+"goldman sachs|identity access management engineering software engineer associate": "2026-12-26T14:54:27+00:00",
+"goldman sachs|identity access management engineering software engineer vice president": "2026-12-26T14:54:27+00:00",
 "google|embedded software engineer kernel drivers and systems engineering": "2026-07-12T06:29:34+00:00",
 "google|software engineer business insights platform": "2026-10-03T19:13:43+00:00",
 "google|software engineer cloud": "2026-07-30T17:48:44+00:00",
@@ -20935,6 +20985,7 @@
 "stripe|backend engineer ai security": "2026-07-14T13:22:23+00:00",
 "stripe|backend engineer core tech canada": "2026-07-14T13:22:23+00:00",
 "stripe|backend engineer core technology": "2026-07-14T13:22:23+00:00",
+"stripe|backend engineer datalake": "2026-12-26T14:54:27+00:00",
 "stripe|backend engineer ui platform": "2026-10-29T15:13:43+00:00",
 "stripe|business systems engineer proserv operations": "2026-12-19T14:10:37+00:00",
 "stripe|full stack engineer builder experience": "2026-10-06T01:18:14+00:00",
@@ -20973,6 +21024,7 @@
 "supabase|software engineer turso": "2026-10-21T23:19:20+00:00",
 "superleap ai crm|software engineer frontend": "2026-09-08T22:40:44+00:00",
 "surety seven technologies|software development engineer": "2026-10-14T13:43:57+00:00",
+"surpluss|full stack software engineer": "2026-12-26T14:54:28+00:00",
 "swaya studio|software engineer": "2026-09-08T22:40:44+00:00",
 "sweet dreams|software engineer for shopify": "2026-10-13T11:48:20+00:00",
 "swiggy|software dev engineer i": "2026-07-22T21:30:31+00:00",
@@ -21132,6 +21184,7 @@
 "trigent software private limited|software engineering full stack engineer": "2026-08-11T21:04:28+00:00",
 "trigent software private limited|software engineering packaged saas application engineer": "2026-09-04T18:59:34+00:00",
 "trigent software private limited|systems engineer hyberabad hybrid": "2026-07-27T21:30:03+00:00",
+"trm labs|software engineer marketing ai automation": "2026-12-26T14:54:27+00:00",
 "trueblue|software engineer": "2026-08-15T12:58:59+00:00",
 "truveta|software engineer data quality": "2026-11-03T19:29:41+00:00",
 "tsavorite scalable intelligence|smts system software engineer security": "2026-09-07T14:15:28+00:00",

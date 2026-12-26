@@ -1,10 +1,10 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-26 05:53 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-26 14:54 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (2097)
+## 🎯 To apply (2100)
 
 _Sorted best-match first when Gemini scoring is on._
 
@@ -14,6 +14,9 @@ _Sorted best-match first when Gemini scoring is on._
 | — | 2026-12-26 | Software Development Engineer - Frontend | Vegapay | [apply ↗](https://www.adzuna.in/details/6021129033?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6021129033?utm_medium=api&` |
 | — | 2026-12-26 | Software Engineer (Java Developer) – Chennai | Sisco Jobs | [apply ↗](https://www.adzuna.in/details/6021038605?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6021038605?utm_medium=api&` |
 | — | 2026-12-26 | Custom Software Engineer | Accenture | [apply ↗](https://www.adzuna.in/details/6020993802?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6020993802?utm_medium=api&` |
+| — | 2026-12-26 | Backend Engineer, Datalake | Stripe | [apply ↗](https://www.adzuna.in/details/6021850717?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6021850717?utm_medium=api&` |
+| — | 2026-12-26 | Software Engineer, Marketing AI & Automation | TRM Labs | [apply ↗](https://www.adzuna.in/details/6021850473?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6021850473?utm_medium=api&` |
+| — | 2026-12-26 | Advisory Software Engineer | Pitney Bowes | [apply ↗](https://www.adzuna.in/details/6021618530?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6021618530?utm_medium=api&` |
 | — | 2026-12-25 | Software Engineer (AI SRE Engineer) | NielsenIQ | [apply ↗](https://www.adzuna.in/details/6020173082?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6020173082?utm_medium=api&` |
 | — | 2026-12-25 | Software Engineer | 21K School | [apply ↗](https://www.adzuna.in/details/6020747261?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6020747261?utm_medium=api&` |
 | — | 2026-12-25 | Software Engineer - Python, AI | UnitedHealth Group | [apply ↗](https://www.adzuna.in/details/6020546253?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6020546253?utm_medium=api&` |
