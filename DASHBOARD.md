@@ -1,15 +1,17 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-26 23:40 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-27 05:45 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (2103)
+## 🎯 To apply (2105)
 
 _Sorted best-match first when Gemini scoring is on._
 
 | fit | found | role | company | apply | after applying, run |
 |---|---|---|---|---|---|
+| — | 2026-12-27 | AVP- Fullstack AI Engineer- HR Tech | Jefferies | [apply ↗](https://www.adzuna.in/details/6022093233?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6022093233?utm_medium=api&` |
+| — | 2026-12-27 | Full Stack Software Engineer | SkyCell AG | [apply ↗](https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530) | `python track.py applied remote-full-stack-software` |
 | — | 2026-12-26 | Software Development Engineer | Career Elevators | [apply ↗](https://www.adzuna.in/details/6021447599?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6021447599?utm_medium=api&` |
 | — | 2026-12-26 | Software Development Engineer - Frontend | Vegapay | [apply ↗](https://www.adzuna.in/details/6021129033?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6021129033?utm_medium=api&` |
 | — | 2026-12-26 | Software Engineer (Java Developer) – Chennai | Sisco Jobs | [apply ↗](https://www.adzuna.in/details/6021038605?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6021038605?utm_medium=api&` |
