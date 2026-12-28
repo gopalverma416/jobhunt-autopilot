@@ -1,16 +1,17 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-28 06:32 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-28 19:00 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (2107)
+## 🎯 To apply (2108)
 
 _Sorted best-match first when Gemini scoring is on._
 
 | fit | found | role | company | apply | after applying, run |
 |---|---|---|---|---|---|
 | — | 2026-12-28 | AI-Native Software Engineer, Paid Expert Panel ($200/hr) | Begun | [apply ↗](https://www.adzuna.in/details/6022977545?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6022977545?utm_medium=api&` |
+| — | 2026-12-28 | Projects Engineer 1 | Emerson | [apply ↗](https://www.adzuna.in/details/6023578112?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6023578112?utm_medium=api&` |
 | — | 2026-12-27 | AVP- Fullstack AI Engineer- HR Tech | Jefferies | [apply ↗](https://www.adzuna.in/details/6022093233?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6022093233?utm_medium=api&` |
 | — | 2026-12-27 | Full Stack Software Engineer | SkyCell AG | [apply ↗](https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530) | `python track.py applied remote-full-stack-software` |
 | — | 2026-12-27 | Software Engineer I | R1 | [apply ↗](https://www.adzuna.in/details/6022859561?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6022859561?utm_medium=api&` |
