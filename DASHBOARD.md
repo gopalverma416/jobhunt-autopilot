@@ -1,10 +1,10 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-29 12:32 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-29 22:13 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (2110)
+## 🎯 To apply (2114)
 
 _Sorted best-match first when Gemini scoring is on._
 
@@ -12,6 +12,10 @@ _Sorted best-match first when Gemini scoring is on._
 |---|---|---|---|---|---|
 | — | 2026-12-29 | C++ Audio and Video Software Engineer | Weekday AI | [apply ↗](https://www.adzuna.in/details/6024435628?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6024435628?utm_medium=api&` |
 | — | 2026-12-29 | Software Engineer (AI / Automation) | Versatile.club | [apply ↗](https://www.adzuna.in/details/6024139448?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6024139448?utm_medium=api&` |
+| — | 2026-12-29 | Software Engineer | Chubb | [apply ↗](https://www.adzuna.in/details/6024601639?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6024601639?utm_medium=api&` |
+| — | 2026-12-29 | Software Engineer - 10366 | Coupa Software | [apply ↗](https://www.adzuna.in/details/6024597937?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6024597937?utm_medium=api&` |
+| — | 2026-12-29 | Data Engineer I, Data Engineer RBS | Amazon | [apply ↗](https://www.amazon.jobs/en/jobs/10638403/data-engineer-i-data-engineer-rbs) | `python track.py applied data-engineer-i-data-engin` |
+| — | 2026-12-29 | System Software Engineer | NVIDIA | [apply ↗](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Remote/System-Software-Engineer_JR2032388) | `python track.py applied System-Software-Engineer_J` |
 | — | 2026-12-28 | AI-Native Software Engineer, Paid Expert Panel ($200/hr) | Begun | [apply ↗](https://www.adzuna.in/details/6022977545?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6022977545?utm_medium=api&` |
 | — | 2026-12-28 | Projects Engineer 1 | Emerson | [apply ↗](https://www.adzuna.in/details/6023578112?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6023578112?utm_medium=api&` |
 | — | 2026-12-27 | AVP- Fullstack AI Engineer- HR Tech | Jefferies | [apply ↗](https://www.adzuna.in/details/6022093233?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6022093233?utm_medium=api&` |
