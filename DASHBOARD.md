@@ -1,15 +1,17 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-29 02:57 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-29 12:32 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (2108)
+## 🎯 To apply (2110)
 
 _Sorted best-match first when Gemini scoring is on._
 
 | fit | found | role | company | apply | after applying, run |
 |---|---|---|---|---|---|
+| — | 2026-12-29 | C++ Audio and Video Software Engineer | Weekday AI | [apply ↗](https://www.adzuna.in/details/6024435628?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6024435628?utm_medium=api&` |
+| — | 2026-12-29 | Software Engineer (AI / Automation) | Versatile.club | [apply ↗](https://www.adzuna.in/details/6024139448?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6024139448?utm_medium=api&` |
 | — | 2026-12-28 | AI-Native Software Engineer, Paid Expert Panel ($200/hr) | Begun | [apply ↗](https://www.adzuna.in/details/6022977545?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6022977545?utm_medium=api&` |
 | — | 2026-12-28 | Projects Engineer 1 | Emerson | [apply ↗](https://www.adzuna.in/details/6023578112?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6023578112?utm_medium=api&` |
 | — | 2026-12-27 | AVP- Fullstack AI Engineer- HR Tech | Jefferies | [apply ↗](https://www.adzuna.in/details/6022093233?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6022093233?utm_medium=api&` |
