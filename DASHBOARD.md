@@ -1,10 +1,10 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-30 06:26 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-30 16:05 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (2116)
+## 🎯 To apply (2120)
 
 _Sorted best-match first when Gemini scoring is on._
 
@@ -12,6 +12,10 @@ _Sorted best-match first when Gemini scoring is on._
 |---|---|---|---|---|---|
 | — | 2026-12-30 | Software Engineer I | MetLife | [apply ↗](https://www.adzuna.in/details/6024788197?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6024788197?utm_medium=api&` |
 | — | 2026-12-30 | SDE2 (Fullstack) | HuntingCube Recruitment Solutions | [apply ↗](https://www.adzuna.in/details/6024788121?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6024788121?utm_medium=api&` |
+| — | 2026-12-30 | Software Engineer I | Weekday AI | [apply ↗](https://www.adzuna.in/details/6025631003?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6025631003?utm_medium=api&` |
+| — | 2026-12-30 | C++ Audio and Video Software Engineer | Weekday AI | [apply ↗](https://www.adzuna.in/details/6025630898?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6025630898?utm_medium=api&` |
+| — | 2026-12-30 | Software Engineer I | Weekday AI | [apply ↗](https://www.adzuna.in/details/6025631005?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6025631005?utm_medium=api&` |
+| — | 2026-12-30 | Founding Software Engineer | Neuroscale AI | [apply ↗](https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578) | `python track.py applied remote-founding-software-e` |
 | — | 2026-12-29 | C++ Audio and Video Software Engineer | Weekday AI | [apply ↗](https://www.adzuna.in/details/6024435628?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6024435628?utm_medium=api&` |
 | — | 2026-12-29 | Software Engineer (AI / Automation) | Versatile.club | [apply ↗](https://www.adzuna.in/details/6024139448?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6024139448?utm_medium=api&` |
 | — | 2026-12-29 | Software Engineer | Chubb | [apply ↗](https://www.adzuna.in/details/6024601639?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6024601639?utm_medium=api&` |
