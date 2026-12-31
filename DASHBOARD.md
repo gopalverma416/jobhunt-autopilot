@@ -1,15 +1,23 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-30 22:05 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-31 06:21 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (2122)
+## 🎯 To apply (2130)
 
 _Sorted best-match first when Gemini scoring is on._
 
 | fit | found | role | company | apply | after applying, run |
 |---|---|---|---|---|---|
+| — | 2026-12-31 | Python Full Stack | Infosys Limited | [apply ↗](https://www.adzuna.in/details/6026064323?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6026064323?utm_medium=api&` |
+| — | 2026-12-31 | .NET Fullstack Development | Infosys Limited | [apply ↗](https://www.adzuna.in/details/6026064241?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6026064241?utm_medium=api&` |
+| — | 2026-12-31 | Java Fullstack | Infosys Limited | [apply ↗](https://www.adzuna.in/details/6026064258?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6026064258?utm_medium=api&` |
+| — | 2026-12-31 | Full Stack Developer | Fireblaze AI School | [apply ↗](https://www.adzuna.in/details/6025898125?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6025898125?utm_medium=api&` |
+| — | 2026-12-31 | Graduate Engineer Trainee | Gsource Technologies INC | [apply ↗](https://www.adzuna.in/details/6025898068?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6025898068?utm_medium=api&` |
+| — | 2026-12-31 | Software Engineer (AI) | Barclays | [apply ↗](https://www.adzuna.in/details/6025898053?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6025898053?utm_medium=api&` |
+| — | 2026-12-31 | Software Engineer – Python Backend Services | Innova software Services Inc | [apply ↗](https://www.adzuna.in/details/6025864780?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6025864780?utm_medium=api&` |
+| — | 2026-12-31 | Software Development Engineer in Test | Weekday AI | [apply ↗](https://www.adzuna.in/details/6025806883?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6025806883?utm_medium=api&` |
 | — | 2026-12-30 | Software Engineer I | MetLife | [apply ↗](https://www.adzuna.in/details/6024788197?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6024788197?utm_medium=api&` |
 | — | 2026-12-30 | SDE2 (Fullstack) | HuntingCube Recruitment Solutions | [apply ↗](https://www.adzuna.in/details/6024788121?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6024788121?utm_medium=api&` |
 | — | 2026-12-30 | Software Engineer I | Weekday AI | [apply ↗](https://www.adzuna.in/details/6025631003?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6025631003?utm_medium=api&` |
