@@ -1,10 +1,10 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-31 06:21 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2026-12-31 16:25 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (2130)
+## 🎯 To apply (2138)
 
 _Sorted best-match first when Gemini scoring is on._
 
@@ -18,6 +18,14 @@ _Sorted best-match first when Gemini scoring is on._
 | — | 2026-12-31 | Software Engineer (AI) | Barclays | [apply ↗](https://www.adzuna.in/details/6025898053?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6025898053?utm_medium=api&` |
 | — | 2026-12-31 | Software Engineer – Python Backend Services | Innova software Services Inc | [apply ↗](https://www.adzuna.in/details/6025864780?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6025864780?utm_medium=api&` |
 | — | 2026-12-31 | Software Development Engineer in Test | Weekday AI | [apply ↗](https://www.adzuna.in/details/6025806883?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6025806883?utm_medium=api&` |
+| — | 2026-12-31 | Software Engineer - Engineering Excellence | StraitsX | [apply ↗](https://www.adzuna.in/details/6026530109?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6026530109?utm_medium=api&` |
+| — | 2026-12-31 | Software Engineer | Meow | [apply ↗](https://www.adzuna.in/details/6026530075?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6026530075?utm_medium=api&` |
+| — | 2026-12-31 | Backend Software Engineer, Credit Cards & Banking | Robinhood | [apply ↗](https://www.adzuna.in/details/6026530060?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6026530060?utm_medium=api&` |
+| — | 2026-12-31 | Software Engineer - December 2026 Graduates | Meow | [apply ↗](https://www.adzuna.in/details/6026530023?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6026530023?utm_medium=api&` |
+| — | 2026-12-31 | Software Development Engineer in Test | Weekday AI | [apply ↗](https://www.adzuna.in/details/6026507954?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6026507954?utm_medium=api&` |
+| — | 2026-12-31 | Software Engineer | Pitney Bowes | [apply ↗](https://www.adzuna.in/details/6026247738?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6026247738?utm_medium=api&` |
+| — | 2026-12-31 | Software Development Engineer 1 | IQVIA | [apply ↗](https://www.adzuna.in/details/6026247550?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6026247550?utm_medium=api&` |
+| — | 2026-12-31 | Software QA Engineer 1 | IQVIA | [apply ↗](https://www.adzuna.in/details/6026247553?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6026247553?utm_medium=api&` |
 | — | 2026-12-30 | Software Engineer I | MetLife | [apply ↗](https://www.adzuna.in/details/6024788197?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6024788197?utm_medium=api&` |
 | — | 2026-12-30 | SDE2 (Fullstack) | HuntingCube Recruitment Solutions | [apply ↗](https://www.adzuna.in/details/6024788121?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6024788121?utm_medium=api&` |
 | — | 2026-12-30 | Software Engineer I | Weekday AI | [apply ↗](https://www.adzuna.in/details/6025631003?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6025631003?utm_medium=api&` |
