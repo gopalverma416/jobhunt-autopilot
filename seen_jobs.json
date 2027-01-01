@@ -18032,6 +18032,82 @@
 "first": "2027-01-01T12:49:12+00:00",
 "sig": "oracle|software engineer platform"
 },
+"https://www.adzuna.in/details/6028460922?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T22:15:37+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/6028462499?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T22:15:37+00:00",
+"sig": "nvidia|platform software engineer factory"
+},
+"https://www.adzuna.in/details/6028462785?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T22:15:37+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/6028463045?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T22:15:37+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/6028463834?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T22:15:37+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/6028463836?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T22:15:37+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/6028463903?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T22:15:37+00:00",
+"sig": "qualys|software engineer"
+},
+"https://www.adzuna.in/details/6028465388?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T22:15:37+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/6028465898?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T22:15:37+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/6028465899?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T22:15:37+00:00",
+"sig": "netomi|data engineer i"
+},
+"https://www.adzuna.in/details/6028466495?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T22:15:37+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/6028467200?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T22:15:37+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/6028467375?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T22:15:37+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/6028467670?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T22:15:37+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/6028468243?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T22:15:37+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/6028468467?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T22:15:37+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/6028468605?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T22:15:36+00:00",
+"sig": "apple|software engineer experimentation platform"
+},
+"https://www.adzuna.in/details/6028468959?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T22:15:36+00:00",
+"sig": "lscc india|software development engineer c fpga eda"
+},
+"https://www.adzuna.in/details/6028470243?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T22:15:36+00:00",
+"sig": "accenture|custom software engineer"
+},
 "https://www.adzuna.in/land/ad/5819192387?se=8uEEIv-K8RGbLL45Ug83Nw&utm_medium=api&utm_source=616fbe19&v=3256D90662C75EA8C93EAA709015A5A64BF6A183": {
 "first": "2026-07-29T03:39:48+00:00",
 "sig": "abb|configurator solution specialist full stack"
@@ -20023,6 +20099,7 @@
 "apple|software engineer": "2026-09-04T12:43:27+00:00",
 "apple|software engineer ai": "2027-01-01T01:23:45+00:00",
 "apple|software engineer content management systems": "2027-01-01T01:23:45+00:00",
+"apple|software engineer experimentation platform": "2027-01-01T22:15:36+00:00",
 "apple|software engineer search indexing platform apple ads": "2026-07-19T10:01:52+00:00",
 "applicate|software engineer": "2026-07-16T03:37:38+00:00",
 "applied information sciences|full stack developer": "2026-10-19T21:02:53+00:00",
@@ -21020,6 +21097,7 @@
 "london stock exchange group|software engineer": "2026-10-09T20:54:31+00:00",
 "lowe's home centers|software engineer": "2026-10-29T21:07:17+00:00",
 "lowe's india|associate software engineer": "2026-11-03T11:56:04+00:00",
+"lscc india|software development engineer c fpga eda": "2027-01-01T22:15:36+00:00",
 "lseg|software engineer": "2026-07-20T18:19:55+00:00",
 "ltm|software engineer": "2026-09-19T04:37:53+00:00",
 "lululemon india tech hub|software engineer data and ai platforms": "2026-08-04T06:40:43+00:00",
@@ -21201,6 +21279,7 @@
 "netapp|software engineer golang python java kubernetes cloud microservices distributed": "2026-08-24T09:04:50+00:00",
 "netchex|database and systems engineer remote bangalore india": "2026-10-11T05:46:50+00:00",
 "netconnect pvt. ltd.|software engineer": "2026-10-09T15:18:52+00:00",
+"netomi|data engineer i": "2027-01-01T22:15:37+00:00",
 "netomi|sde i fullstack": "2026-08-01T17:14:47+00:00",
 "netsmart india|software engineer java full stack": "2026-12-17T15:04:40+00:00",
 "netsmart india|software engineer net full stack": "2026-11-11T16:10:04+00:00",
@@ -21257,6 +21336,7 @@
 "numerator|software engineer net c and angular": "2026-10-30T15:03:11+00:00",
 "numerator|software engineer winforms c asp net": "2026-10-16T04:32:00+00:00",
 "nvent|graduate engineer cooling mechnical": "2026-10-31T19:59:15+00:00",
+"nvidia|platform software engineer factory": "2027-01-01T22:15:37+00:00",
 "nvidia|software engineer nvidia openshell": "2026-07-20T11:12:54+00:00",
 "nvidia|software engineer openshell": "2026-07-13T15:15:06+00:00",
 "nvidia|software engineer production engineering": "2026-07-14T10:13:54+00:00",
