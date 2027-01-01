@@ -1432,6 +1432,10 @@
 "first": "2026-12-16T03:44:10+00:00",
 "sig": "dropbox|backend product software engineer product trust"
 },
+"https://jobs.dropbox.com/listing/8522670?gh_jid=8522670": {
+"first": "2027-01-01T01:23:46+00:00",
+"sig": "dropbox|infrastructure software engineer fleet automation"
+},
 "https://jobs.elastic.co/jobs?gh_jid=8462274&gh_jid=8462274": {
 "first": "2026-12-08T10:55:51+00:00",
 "sig": "elastic|software engineer platform infrastructure"
@@ -17956,6 +17960,74 @@
 "first": "2026-12-31T16:25:00+00:00",
 "sig": "straitsx|software engineer engineering excellence"
 },
+"https://www.adzuna.in/details/6026654191?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T01:23:45+00:00",
+"sig": "athena health|member of technical staff backend"
+},
+"https://www.adzuna.in/details/6026655026?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T01:23:46+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/6026655862?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T01:23:46+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/6026656066?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T01:23:46+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/6026656190?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T01:23:45+00:00",
+"sig": "apple|java backend engineer retail engineering"
+},
+"https://www.adzuna.in/details/6026656298?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T01:23:46+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/6026656516?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T01:23:45+00:00",
+"sig": "pitney bowes|advisory software engineer"
+},
+"https://www.adzuna.in/details/6026656619?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T01:23:45+00:00",
+"sig": "apple|software engineer ai"
+},
+"https://www.adzuna.in/details/6026657410?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T01:23:45+00:00",
+"sig": "apple|software engineer content management systems"
+},
+"https://www.adzuna.in/details/6026657840?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T01:23:45+00:00",
+"sig": "groww.|software development engineer i"
+},
+"https://www.adzuna.in/details/6026657991?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T01:23:46+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/6026658113?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T01:23:46+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/6026658288?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T01:23:45+00:00",
+"sig": "apple|software development engineer in test retail cs e"
+},
+"https://www.adzuna.in/details/6026658396?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T01:23:46+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/6026658836?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T01:23:45+00:00",
+"sig": "accenture|ai native software engineer"
+},
+"https://www.adzuna.in/details/6026658995?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T01:23:45+00:00",
+"sig": "accenture|custom software engineer"
+},
+"https://www.adzuna.in/details/6026659340?utm_medium=api&utm_source=616fbe19": {
+"first": "2027-01-01T01:23:45+00:00",
+"sig": "apple|junior software development engineer in test retail engineering is t"
+},
 "https://www.adzuna.in/land/ad/5819192387?se=8uEEIv-K8RGbLL45Ug83Nw&utm_medium=api&utm_source=616fbe19&v=3256D90662C75EA8C93EAA709015A5A64BF6A183": {
 "first": "2026-07-29T03:39:48+00:00",
 "sig": "abb|configurator solution specialist full stack"
@@ -19942,7 +20014,11 @@
 "appfire|software engineer": "2026-08-23T13:01:55+00:00",
 "apple|integration engineering software engineer": "2026-10-28T15:06:38+00:00",
 "apple|java backend engineer retail engineering": "2026-10-10T14:28:21+00:00",
+"apple|junior software development engineer in test retail engineering is t": "2027-01-01T01:23:45+00:00",
+"apple|software development engineer in test retail cs e": "2027-01-01T01:23:45+00:00",
 "apple|software engineer": "2026-09-04T12:43:27+00:00",
+"apple|software engineer ai": "2027-01-01T01:23:45+00:00",
+"apple|software engineer content management systems": "2027-01-01T01:23:45+00:00",
 "apple|software engineer search indexing platform apple ads": "2026-07-19T10:01:52+00:00",
 "applicate|software engineer": "2026-07-16T03:37:38+00:00",
 "applied information sciences|full stack developer": "2026-10-19T21:02:53+00:00",
@@ -20424,6 +20500,7 @@
 "dropbox|backend product software engineer product trust": "2026-12-16T03:44:10+00:00",
 "dropbox|frontend product software engineer design systems": "2026-07-14T13:22:21+00:00",
 "dropbox|infrastructure software engineer": "2026-07-14T13:22:22+00:00",
+"dropbox|infrastructure software engineer fleet automation": "2027-01-01T01:23:46+00:00",
 "dropbox|infrastructure software engineer release systems": "2026-07-14T13:22:22+00:00",
 "droplet.ink|backend engineer": "2026-09-03T12:49:39+00:00",
 "dtcc|software development engineer in test": "2026-08-15T16:41:25+00:00",
@@ -20672,6 +20749,7 @@
 "groupsoft us inc|full stack developer with aws devops": "2026-10-08T15:37:08+00:00",
 "growloc private limited|software development engineer": "2026-08-11T02:28:04+00:00",
 "growsmart smb solutions pvt ltd|software engineer front end react js": "2026-10-09T15:18:52+00:00",
+"groww.|software development engineer i": "2027-01-01T01:23:45+00:00",
 "groww.|software development engineer i w rn": "2026-12-02T21:37:51+00:00",
 "gsource technologies inc|graduate engineer trainee": "2026-12-31T06:21:29+00:00",
 "gsstech group|software engineer fullstack": "2026-09-24T13:33:16+00:00",

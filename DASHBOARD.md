@@ -1,15 +1,19 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2026-12-31 16:25 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2027-01-01 01:23 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (2138)
+## 🎯 To apply (2142)
 
 _Sorted best-match first when Gemini scoring is on._
 
 | fit | found | role | company | apply | after applying, run |
 |---|---|---|---|---|---|
+| — | 2027-01-01 | Junior Software Development Engineer in Test, Retail Engineering - IS&T | Apple | [apply ↗](https://www.adzuna.in/details/6026659340?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6026659340?utm_medium=api&` |
+| — | 2027-01-01 | Software Development Engineer - I | Groww. | [apply ↗](https://www.adzuna.in/details/6026657840?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6026657840?utm_medium=api&` |
+| — | 2027-01-01 | Software Engineer : AI | Apple | [apply ↗](https://www.adzuna.in/details/6026656619?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6026656619?utm_medium=api&` |
+| — | 2027-01-01 | Member of Technical Staff- Backend | Athena Health | [apply ↗](https://www.adzuna.in/details/6026654191?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6026654191?utm_medium=api&` |
 | — | 2026-12-31 | Python Full Stack | Infosys Limited | [apply ↗](https://www.adzuna.in/details/6026064323?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6026064323?utm_medium=api&` |
 | — | 2026-12-31 | .NET Fullstack Development | Infosys Limited | [apply ↗](https://www.adzuna.in/details/6026064241?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6026064241?utm_medium=api&` |
 | — | 2026-12-31 | Java Fullstack | Infosys Limited | [apply ↗](https://www.adzuna.in/details/6026064258?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6026064258?utm_medium=api&` |
