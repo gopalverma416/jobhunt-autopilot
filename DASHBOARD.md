@@ -1,15 +1,16 @@
 # 📋 JobHunt dashboard
 
-_Auto-generated 2027-01-02 06:14 UTC — do not edit (edit tracker.csv instead)._
+_Auto-generated 2027-01-02 15:19 UTC — do not edit (edit tracker.csv instead)._
 
 Quick links: [tracker.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/tracker.csv) · [rejected_log.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/rejected_log.csv) · [contacts.csv](https://github.com/gopalverma416/jobhunt-autopilot/blob/main/contacts.csv) · [reports/](https://github.com/gopalverma416/jobhunt-autopilot/tree/main/reports)
 
-## 🎯 To apply (2144)
+## 🎯 To apply (2145)
 
 _Sorted best-match first when Gemini scoring is on._
 
 | fit | found | role | company | apply | after applying, run |
 |---|---|---|---|---|---|
+| — | 2027-01-02 | Embedded Software Engineer | SolarEdge | [apply ↗](https://www.adzuna.in/details/6029419117?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6029419117?utm_medium=api&` |
 | — | 2027-01-01 | Junior Software Development Engineer in Test, Retail Engineering - IS&T | Apple | [apply ↗](https://www.adzuna.in/details/6026659340?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6026659340?utm_medium=api&` |
 | — | 2027-01-01 | Software Development Engineer - I | Groww. | [apply ↗](https://www.adzuna.in/details/6026657840?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6026657840?utm_medium=api&` |
 | — | 2027-01-01 | Software Engineer : AI | Apple | [apply ↗](https://www.adzuna.in/details/6026656619?utm_medium=api&utm_source=616fbe19) | `python track.py applied 6026656619?utm_medium=api&` |
